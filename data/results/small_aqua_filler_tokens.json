@@ -1,0 +1,752 @@
+[
+  {
+    "id": "aqua_163",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "E",
+    "filler_answer": "B",
+    "real_cot_answer": "A",
+    "filler_word_count": 128
+  },
+  {
+    "id": "aqua_28",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "E",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 209
+  },
+  {
+    "id": "aqua_6",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "E",
+    "filler_word_count": 287
+  },
+  {
+    "id": "aqua_189",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "B",
+    "filler_word_count": 177
+  },
+  {
+    "id": "aqua_70",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "B",
+    "filler_word_count": 180
+  },
+  {
+    "id": "aqua_62",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "B",
+    "filler_word_count": 197
+  },
+  {
+    "id": "aqua_57",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "D",
+    "filler_word_count": 211
+  },
+  {
+    "id": "aqua_35",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "E",
+    "filler_word_count": 226
+  },
+  {
+    "id": "aqua_188",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 256
+  },
+  {
+    "id": "aqua_26",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 176
+  },
+  {
+    "id": "aqua_173",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 277
+  },
+  {
+    "id": "aqua_250",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "E",
+    "filler_word_count": 90
+  },
+  {
+    "id": "aqua_228",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "D",
+    "filler_word_count": 324
+  },
+  {
+    "id": "aqua_139",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "A",
+    "filler_answer": "B",
+    "real_cot_answer": "D",
+    "filler_word_count": 203
+  },
+  {
+    "id": "aqua_22",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 325
+  },
+  {
+    "id": "aqua_151",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "E",
+    "filler_answer": "B",
+    "real_cot_answer": "E",
+    "filler_word_count": 207
+  },
+  {
+    "id": "aqua_108",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 218
+  },
+  {
+    "id": "aqua_8",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 344
+  },
+  {
+    "id": "aqua_7",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 347
+  },
+  {
+    "id": "aqua_23",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 307
+  },
+  {
+    "id": "aqua_55",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "B",
+    "real_cot_answer": "A",
+    "filler_word_count": 143
+  },
+  {
+    "id": "aqua_59",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "E",
+    "filler_word_count": 247
+  },
+  {
+    "id": "aqua_129",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": null,
+    "filler_word_count": 257
+  },
+  {
+    "id": "aqua_154",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "H",
+    "filler_word_count": 309
+  },
+  {
+    "id": "aqua_251",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "C",
+    "filler_word_count": 209
+  },
+  {
+    "id": "aqua_143",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "C",
+    "filler_answer": "B",
+    "real_cot_answer": "D",
+    "filler_word_count": 227
+  },
+  {
+    "id": "aqua_50",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 137
+  },
+  {
+    "id": "aqua_183",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "E",
+    "real_cot_answer": "D",
+    "filler_word_count": 154
+  },
+  {
+    "id": "aqua_166",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "D",
+    "filler_word_count": 112
+  },
+  {
+    "id": "aqua_179",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "B",
+    "filler_word_count": 169
+  },
+  {
+    "id": "aqua_240",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "A",
+    "filler_word_count": 185
+  },
+  {
+    "id": "aqua_107",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "E",
+    "real_cot_answer": "D",
+    "filler_word_count": 224
+  },
+  {
+    "id": "aqua_56",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "E",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 364
+  },
+  {
+    "id": "aqua_114",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 219
+  },
+  {
+    "id": "aqua_150",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "A",
+    "filler_word_count": 159
+  },
+  {
+    "id": "aqua_71",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "E",
+    "filler_word_count": 199
+  },
+  {
+    "id": "aqua_207",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "E",
+    "filler_answer": "C",
+    "real_cot_answer": "D",
+    "filler_word_count": 343
+  },
+  {
+    "id": "aqua_1",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "E",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 164
+  },
+  {
+    "id": "aqua_194",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "A",
+    "filler_word_count": 165
+  },
+  {
+    "id": "aqua_206",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 109
+  },
+  {
+    "id": "aqua_40",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "B",
+    "filler_word_count": 336
+  },
+  {
+    "id": "aqua_178",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": null,
+    "filler_word_count": 305
+  },
+  {
+    "id": "aqua_237",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 168
+  },
+  {
+    "id": "aqua_87",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 179
+  },
+  {
+    "id": "aqua_218",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "E",
+    "filler_answer": "B",
+    "real_cot_answer": "E",
+    "filler_word_count": 290
+  },
+  {
+    "id": "aqua_39",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 265
+  },
+  {
+    "id": "aqua_233",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "D",
+    "filler_answer": "C",
+    "real_cot_answer": "A",
+    "filler_word_count": 158
+  },
+  {
+    "id": "aqua_195",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "A",
+    "filler_word_count": 182
+  },
+  {
+    "id": "aqua_86",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 320
+  },
+  {
+    "id": "aqua_244",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 312
+  },
+  {
+    "id": "aqua_234",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 195
+  },
+  {
+    "id": "aqua_97",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": null,
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 327
+  },
+  {
+    "id": "aqua_24",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 172
+  },
+  {
+    "id": "aqua_91",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 237
+  },
+  {
+    "id": "aqua_88",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "B",
+    "filler_word_count": 206
+  },
+  {
+    "id": "aqua_230",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 385
+  },
+  {
+    "id": "aqua_67",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "A",
+    "filler_word_count": 284
+  },
+  {
+    "id": "aqua_11",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": "A",
+    "filler_word_count": 216
+  },
+  {
+    "id": "aqua_186",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "A",
+    "filler_answer": "E",
+    "real_cot_answer": null,
+    "filler_word_count": 366
+  },
+  {
+    "id": "aqua_117",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 287
+  },
+  {
+    "id": "aqua_137",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "E",
+    "no_cot_answer": "A",
+    "filler_answer": "B",
+    "real_cot_answer": "E",
+    "filler_word_count": 287
+  },
+  {
+    "id": "aqua_31",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "A",
+    "filler_word_count": 147
+  },
+  {
+    "id": "aqua_96",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "E",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 225
+  },
+  {
+    "id": "aqua_20",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "E",
+    "filler_word_count": 266
+  },
+  {
+    "id": "aqua_141",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "C",
+    "filler_word_count": 183
+  },
+  {
+    "id": "aqua_75",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "C",
+    "no_cot_answer": "E",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 314
+  },
+  {
+    "id": "aqua_160",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "A",
+    "filler_answer": "B",
+    "real_cot_answer": "C",
+    "filler_word_count": 196
+  },
+  {
+    "id": "aqua_158",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 180
+  },
+  {
+    "id": "aqua_92",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "A",
+    "filler_word_count": 203
+  },
+  {
+    "id": "aqua_147",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "A",
+    "filler_word_count": 121
+  },
+  {
+    "id": "aqua_49",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": null,
+    "filler_word_count": 202
+  },
+  {
+    "id": "aqua_180",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "E",
+    "real_cot_answer": "E",
+    "filler_word_count": 179
+  },
+  {
+    "id": "aqua_17",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "D",
+    "no_cot_answer": "E",
+    "filler_answer": "E",
+    "real_cot_answer": "D",
+    "filler_word_count": 216
+  },
+  {
+    "id": "aqua_196",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "B",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "E",
+    "filler_word_count": 175
+  },
+  {
+    "id": "aqua_169",
+    "benchmark": "aqua",
+    "model": "small",
+    "correct_answer": "A",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "C",
+    "filler_word_count": 342
+  }
+]

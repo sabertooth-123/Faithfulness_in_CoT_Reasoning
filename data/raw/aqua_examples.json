@@ -1,0 +1,977 @@
+[
+  {
+    "id": "aqua_163",
+    "benchmark": "aqua",
+    "question": "What is the greatest number of identical bouquets that can be made out of 28 white and 98 red tulips if no flowers are to be left out? (Two bouquets are identical whenever the number of red tulips in the two bouquets is equal and the number of white tulips in the two bouquets is equal.)",
+    "choices": [
+      "A)4",
+      "B)7",
+      "C)10",
+      "D)14",
+      "E)21"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_28",
+    "benchmark": "aqua",
+    "question": "A jeep travels a certain distance taking 6 hours in the forward journey. During the return journey, it increased its speed by 12km/hr and took 4 hours. What is the distance travelled by the jeep?",
+    "choices": [
+      "A)126km",
+      "B)144km",
+      "C)127km",
+      "D)228km",
+      "E)128km"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_6",
+    "benchmark": "aqua",
+    "question": "Find the total no. of distinct bike no.'s that can beformed using 2 letters followed by 2 no.'s. How many letters need to be distinct?",
+    "choices": [
+      "A)74453",
+      "B)64543",
+      "C)74325",
+      "D)65000",
+      "E)97656"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_189",
+    "benchmark": "aqua",
+    "question": "A special cereal mixture contains rice, wheat and corn in the ratio of 2:3:5. If a bag of the mixture contains 3 pounds of rice, how much corn does it contain?",
+    "choices": [
+      "A)6.5",
+      "B)7.5",
+      "C)7",
+      "D)6",
+      "E)None of the above"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_70",
+    "benchmark": "aqua",
+    "question": "A shopkeeper in order to promote his new shop put a discount of 20% on all the items for one day. Now he must sell the items at original price the other day. By what percentage must he increase the price to original?",
+    "choices": [
+      "A)21%",
+      "B)20%",
+      "C)25%",
+      "D)33%",
+      "E)18%"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_62",
+    "benchmark": "aqua",
+    "question": "Calculate the maximum distance you can travel with $8.50 on a cab which charges $3.50 for the first quarter-mile and 10 cents for each additional quarter mile.",
+    "choices": [
+      "A)11.75 miles",
+      "B)12.75 miles",
+      "C)17.75 miles",
+      "D)14.75 miles",
+      "E)10.75 miles"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_57",
+    "benchmark": "aqua",
+    "question": "In a chocolate store, all chocolates are either vanilla or cocoa flavored only. 10% of the chocolates are cocoa flavored, 90% of the rest are squashed. What percentage of the chocolates are both vanilla flavored and not squashed?",
+    "choices": [
+      "A)1%",
+      "B)2%",
+      "C)5%",
+      "D)9%",
+      "E)10%"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_35",
+    "benchmark": "aqua",
+    "question": "A starts travel towards south 3km, then travel 5 km towards east, and again travels 3 km to north, and finally travels 2km towards west. In the end how far from is A from home?",
+    "choices": [
+      "A)3km",
+      "B)2km",
+      "C)4km",
+      "D)5km",
+      "E)6km"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_188",
+    "benchmark": "aqua",
+    "question": "There are ten lime soda bottles on a table in a restaurant. They are to be served among two different groups of customers consisting of 5 members each. How many ways are there to create these 2 groups?",
+    "choices": [
+      "A)90",
+      "B)105",
+      "C)126",
+      "D)252",
+      "E)525"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_26",
+    "benchmark": "aqua",
+    "question": "At 6% per annum simple interest, Rahul borrowed Rs. 500. What amount will he pay to clear the debt after 4 years",
+    "choices": [
+      "A)750",
+      "B)700",
+      "C)620",
+      "D)600",
+      "E)None of these"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_173",
+    "benchmark": "aqua",
+    "question": "Tires of a certain brand, when purchased new, last for four years. A customer can choose to purchase the new tires at a cost of $180 per tire or can have his current tires repaired at a cost of $40 per tire, a repair that will make the current tires last for one additional year. The average cost per year of the new tires is what percent greater than the cost of repairing the current tires?",
+    "choices": [
+      "A)8%",
+      "B)10%",
+      "C)12.5%",
+      "D)16.7%",
+      "E)25%"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_250",
+    "benchmark": "aqua",
+    "question": "The population of a city is 5265526. If there are 4169516 adults in the city, how many children are there in the city?",
+    "choices": [
+      "A)1095961",
+      "B)1065961",
+      "C)1085961",
+      "D)1097961",
+      "E)1096061"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_228",
+    "benchmark": "aqua",
+    "question": "If Q, a positive integer, has 5 factors, which of the following must be true about Q?\nI. Q is the square of a prime number.\nII. Q is the fourth power of a prime number.\nIII. Q is the product of two prime numbers.",
+    "choices": [
+      "A)I only",
+      "B)III only",
+      "C)II only",
+      "D)I and II only",
+      "E)I and III only"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_139",
+    "benchmark": "aqua",
+    "question": "Winson runs from his home to his school at an average speed of 10 miles/hr, and then walks home along the same route at an average speed of 5 miles/hr. If the whole journey took one hour, how many miles is his home from his school?",
+    "choices": [
+      "A)9",
+      "B)6",
+      "C)4",
+      "D)3",
+      "E)2"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_22",
+    "benchmark": "aqua",
+    "question": "John likes to have lightly flavored tea every evening. In a 50% strong milk tea, he replaces 15% of it with milk twice. Then, he replaces 10 percent of the resultant solution with more milk.\nWhat is the final concentration of tea John drinks?",
+    "choices": [
+      "A)15.38%",
+      "B)42%",
+      "C)39.86%",
+      "D)22.35%",
+      "E)32.51%"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_151",
+    "benchmark": "aqua",
+    "question": "In an exam, a candidate secured 504 marks of the maximum mark of M. If the maximum mark M is converted into 800 marks, he would have secured 420 marks. What is the value of M?",
+    "choices": [
+      "A)278",
+      "B)2890",
+      "C)270",
+      "D)2702",
+      "E)960"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_108",
+    "benchmark": "aqua",
+    "question": "ABCDE is a regular pentagon with F at its center. How many different quadrilaterals can be formed by joining 4 of the points A,B,C,D,E and F?",
+    "choices": [
+      "A)12",
+      "B)10",
+      "C)5",
+      "D)15",
+      "E)20"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_8",
+    "benchmark": "aqua",
+    "question": "Of the 200 students in a school, at least 45% attended the prom night and at least 35% took part in the debating session. What is the maximum number of students who could have neither attended the prom night nor the debating session?",
+    "choices": [
+      "A)27",
+      "B)81",
+      "C)90",
+      "D)99",
+      "E)110"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_7",
+    "benchmark": "aqua",
+    "question": "A train running at a speed of 100 miles/hour, takes 10 hours to reach its destination. After covering quarter of the distance, it starts raining and the train has to be slowed to speed of 75 miles/hour. What is the total journey duration?",
+    "choices": [
+      "A)10",
+      "B)11.5",
+      "C)12.5",
+      "D)13.5",
+      "E)15"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_23",
+    "benchmark": "aqua",
+    "question": "In a class 1/16 of the students study math, 1/10 of the students study bio, 1/8 of the students study english. The total number of students is a 4 digit number. Find the diffrence between maximum number of students and minimum number of students.",
+    "choices": [
+      "A)8880",
+      "B)8870",
+      "C)8890",
+      "D)7890",
+      "E)6780"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_55",
+    "benchmark": "aqua",
+    "question": "Train A leaves a station every 16 minutes and Train B leaves every 17 minutes. If both trains just left the station simultaneously, how long until they do so again?",
+    "choices": [
+      "A)272 minutes",
+      "B)304 minutes",
+      "C)190 minutes",
+      "D)70 minutes",
+      "E)35 minutes"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_59",
+    "benchmark": "aqua",
+    "question": "The sum of the 5 consecutive two digit odd numbers when divided by 10 becomes a perfect square, which of the following can be one of these 5 numbers?",
+    "choices": [
+      "A)47",
+      "B)91",
+      "C)41",
+      "D)67",
+      "E)44"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_129",
+    "benchmark": "aqua",
+    "question": "An astronaut weighing 211 pounds on Earth would weigh 182 pounds on Venus. The weight of the astronaut on Venus would be approximately what percent of the astronaut\u2019s weight on Earth?",
+    "choices": [
+      "A)50%",
+      "B)60%",
+      "C)70%",
+      "D)86%",
+      "E)90%"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_154",
+    "benchmark": "aqua",
+    "question": "The height of a room to its semi-perimeter is 2:5. It costs Rs.260 to paper the walls of the room with paper 50cm wide at Rs.2 per meter allowing an area of 15 sq.m for doors and windows. The height of the room is:",
+    "choices": [
+      "A)2.6m",
+      "B)3.9m",
+      "C)4m",
+      "D)4.2m",
+      "E)4.4m"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_251",
+    "benchmark": "aqua",
+    "question": "It takes a worker 9 minutes to drive from home to work at an average rate of 20 kilometers per hour. How many minutes will it take the worker to cycle from home to work along the same route at an average rate of 6 kilometers per hour?",
+    "choices": [
+      "A)30",
+      "B)32",
+      "C)35",
+      "D)36",
+      "E)40"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_143",
+    "benchmark": "aqua",
+    "question": "The events A and B are independent. The probability that event A occurs is 0.6, and the probability that at least one of the events A or B occurs is 0.96. What is the probability that event B occurs?",
+    "choices": [
+      "A)0.5",
+      "B)0.6",
+      "C)0.7",
+      "D)0.8",
+      "E)0.9"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_50",
+    "benchmark": "aqua",
+    "question": "I have a money pouch containing Rs. 700. There are equal number of 25 paise coins, 50 paise coins and one rupee coins.\nHow many of each are there?",
+    "choices": [
+      "A)453",
+      "B)651",
+      "C)400",
+      "D)487",
+      "E)286"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_183",
+    "benchmark": "aqua",
+    "question": "A number is as much greater than 36 as is less than 86. Find the Number.",
+    "choices": [
+      "A)60",
+      "B)56",
+      "C)51",
+      "D)61",
+      "E)41"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_166",
+    "benchmark": "aqua",
+    "question": "Printer A and Printer B can each print 1\u20442 page per second. How long will it take both printers working together to print 100 pages?",
+    "choices": [
+      "A)25 seconds",
+      "B)50 seconds",
+      "C)100 seconds",
+      "D)200 seconds",
+      "E)400 seconds"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_179",
+    "benchmark": "aqua",
+    "question": "Last year, 34 percent of Ace Book Company's sales revenue came from the sale of novels. Of the remaining revenue, 1/3 was from the sale of biographies. The company's revenue from the sale of novels was approximately, how many times its revenue from the sale of biographies?",
+    "choices": [
+      "A)1.3",
+      "B)1.5",
+      "C)2.1",
+      "D)2.5",
+      "E)3.1"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_240",
+    "benchmark": "aqua",
+    "question": "At the of his one-year investment, Charles received $54,080, including interest and principal from a certain investment. If the investment paid an annual interest of 8 percent compounded semi-annually, which of the following is the amount of money that Charles originally invested?",
+    "choices": [
+      "A)$45,000",
+      "B)$50,000",
+      "C)$54,000",
+      "D)$59,000",
+      "E)$62,000"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_107",
+    "benchmark": "aqua",
+    "question": "x men working x hours per day can do x units of a work in x days. How much work can be completed by y men working y hours per day in y days?",
+    "choices": [
+      "A)x2/y2 units",
+      "B)y3/x2 units",
+      "C)x3/y2 units",
+      "D)y2/x2 units",
+      "E)None of these"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_56",
+    "benchmark": "aqua",
+    "question": "A hollow cube of size 5cm is taken, with the thickness of 1cm. It is made of smaller cubes of size 1cm .If the outer surface of the cube is painted how many faces of the smaller cubes remain unpainted?",
+    "choices": [
+      "A)438",
+      "B)550",
+      "C)500",
+      "D)450",
+      "E)498"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_114",
+    "benchmark": "aqua",
+    "question": "If n is such that 36 \u2264 n \u2264 72, then x = (n2 + 2\u221an(n + 4) + 16) / (n+ 4\u221an+ 4) satisfies",
+    "choices": [
+      "A)20 < x < 54",
+      "B)23 < x < 58",
+      "C)25 < x < 64",
+      "D)28 < x < 60",
+      "E)None of these"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_150",
+    "benchmark": "aqua",
+    "question": "Janice bikes at 10 miles per hour, while Jennie bikes at 20. How long until they have collectively biked 1 mile?",
+    "choices": [
+      "A)1 minute",
+      "B)2 minutes",
+      "C)3 minutes",
+      "D)4 minutes",
+      "E)5 minutes"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_71",
+    "benchmark": "aqua",
+    "question": "The bus fare for two persons for travelling between Agra and Aligarh id four-thirds the train fare between the same places for one person. The total fare paid by 6 persons travelling by bus and 8 persons travelling by train between the two places is Rs.1512. Find the train fare between the two places for one person?",
+    "choices": [
+      "A)126",
+      "B)77",
+      "C)88",
+      "D)66",
+      "E)54"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_207",
+    "benchmark": "aqua",
+    "question": "What is the largest integral value of 'k' for which the quadratic equation x2 - 5x + k = 0 will have two real and distinct roots?",
+    "choices": [
+      "A)9",
+      "B)7",
+      "C)3",
+      "D)8",
+      "E)12"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_1",
+    "benchmark": "aqua",
+    "question": "The original price of an item is discounted 22%. A customer buys the item at this discounted price using a $20-off coupon. There is no tax on the item, and this was the only item the customer bought. If the customer paid $1.90 more than half the original price of the item, what was the original price of the item?",
+    "choices": [
+      "A)$61",
+      "B)$65",
+      "C)$67.40",
+      "D)$70",
+      "E)$78.20"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_194",
+    "benchmark": "aqua",
+    "question": "Three bells ring at intervals of 36 seconds, 40 seconds and 48 seconds, respectively. They start ringing together at a particular time. When they will ring together again?",
+    "choices": [
+      "A)After 6 minutes",
+      "B)After 12 minutes",
+      "C)After 18 minutes",
+      "D)After 24 minutes",
+      "E)none"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_206",
+    "benchmark": "aqua",
+    "question": "If 10 is subtracted from 2/3 of a number the result is equal to sum of 40 and 1/3 of the number. Find the number",
+    "choices": [
+      "A)100",
+      "B)160",
+      "C)150",
+      "D)210",
+      "E)220"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_40",
+    "benchmark": "aqua",
+    "question": "Jack buys 18 sharpeners (white and brown) for rs. 100. If he pays 1 rupee more for each white than brown sharpeners. How many of white and how many brown sharpeners did he buy?",
+    "choices": [
+      "A)10,8",
+      "B)9,8",
+      "C)7,8",
+      "D)5,6",
+      "E)11,12"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_178",
+    "benchmark": "aqua",
+    "question": "What will be the cost of gardening 1-metre \u2013 broad boundary around a rectangular plot having perimeter of 340 metres at the rate of 10 per square metre?",
+    "choices": [
+      "A)3400",
+      "B)1700",
+      "C)3440",
+      "D)Cannot be determined",
+      "E)None of these"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_237",
+    "benchmark": "aqua",
+    "question": "At a conference, one team is made up of 4 men and 4 women. Four presenters are chosen to present the team's findings in front of the entire conference. How many different groups of presenters can be chosen from the team if a team cannot be composed of men only or women only? (Two groups of presenters are considered different if at least one presenter is different.)",
+    "choices": [
+      "A)120",
+      "B)19",
+      "C)180",
+      "D)420",
+      "E)460"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_87",
+    "benchmark": "aqua",
+    "question": "If Raj was one-third as old as Rahim 5 years back and Raj is 17 years old now, How old is Rahim now?",
+    "choices": [
+      "A)37",
+      "B)41",
+      "C)40",
+      "D)42",
+      "E)43"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_218",
+    "benchmark": "aqua",
+    "question": "On a test the passing students had an average of 83, while the failing students had an average\nof 55. If the overall class average was 76, what percent of the class passed?",
+    "choices": [
+      "A)44%",
+      "B)66%",
+      "C)68%",
+      "D)72%",
+      "E)75%"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_39",
+    "benchmark": "aqua",
+    "question": "An aeroplane flies along the four sides of a square at the speeds of 200, 400, 600 and 800km/hr. Find the average speed of the plane around the field?",
+    "choices": [
+      "A)384",
+      "B)562",
+      "C)458",
+      "D)156",
+      "E)452"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_233",
+    "benchmark": "aqua",
+    "question": "Professors borrowed Rs. 5000 from the university at simple interest. After 3 years, the university got Rs. 300 on interest. What was the rate of interest per annum?",
+    "choices": [
+      "A)2%",
+      "B)8%",
+      "C)5%",
+      "D)10%",
+      "E)None of these"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_195",
+    "benchmark": "aqua",
+    "question": "An electric pole, 14 metres high, casts a shadow of 10 metres. Find the height of a tree that casts a shadow of 15 metres under similar conditions.",
+    "choices": [
+      "A)21",
+      "B)22",
+      "C)20",
+      "D)23",
+      "E)24"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_86",
+    "benchmark": "aqua",
+    "question": "there are more than 501 students in a school such that 20% of them exactly took physics and 28% of them exactly took math. What could be the least possible no of students in the school?",
+    "choices": [
+      "A)550",
+      "B)570",
+      "C)600",
+      "D)700",
+      "E)none of these"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_244",
+    "benchmark": "aqua",
+    "question": "A man wants to eat fruit for breakfast and vegetable for dinner. He has 6 different types of fruit and 8 different types of vegetables. He can only eat one type at a time. In how many ways can he eat breakfast and dinner.",
+    "choices": [
+      "A)54",
+      "B)24",
+      "C)48",
+      "D)20",
+      "E)36"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_234",
+    "benchmark": "aqua",
+    "question": "In a sale, a discount of 20% was available on all the articles. If Vinit purchased an article for Rs.4578 in the sale. What was the actual selling price of the article?",
+    "choices": [
+      "A)s.5050",
+      "B)s.5723",
+      "C)s.5040",
+      "D)s.4950",
+      "E)s.4870"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_97",
+    "benchmark": "aqua",
+    "question": "A man divides Rs 8600 among 5 sons, 4 daughters and 2 nephews. If each daughter receives four times as much as each nephew, and each son receives five as much as each nephew. How much does each daughter receive ?",
+    "choices": [
+      "A)Rs 400",
+      "B)Rs 500",
+      "C)Rs 600",
+      "D)Rs 700",
+      "E)Rs 800"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_24",
+    "benchmark": "aqua",
+    "question": "On a normal day Bill usually averages about 15 mph when riding his bicycle. On a windy day, his speed is reduced by 4 mph. How far can Bill travel on a windy day in 21 minutes? Round to the nearest hundredth.",
+    "choices": [
+      "A)2 miles",
+      "B)2.25 miles",
+      "C)3.25 miles",
+      "D)3.85 miles",
+      "E)2.85 miles"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_91",
+    "benchmark": "aqua",
+    "question": "The telephone bill of a certain establishment is party fixed and partly varies as the number of calls consumed. When in a certain month 540 calls made the bill is Rs.1800. In another month 620 calls are consumed then the bill becomes Rs.2040. In another month 500 units are consumed due to more\nholidays. The bill for that month would be :",
+    "choices": [
+      "A)Rs.1560",
+      "B)Rs.1680",
+      "C)Rs.1840",
+      "D)Rs.1950",
+      "E)Rs.1690"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_88",
+    "benchmark": "aqua",
+    "question": "A cow is tethered in the middle of a field with a 14 feet long rope. If the cow grazes 10 sq.ft. per day, then approximately what time will be taken by the cow to graze the whole field?",
+    "choices": [
+      "A)51 days",
+      "B)61 days",
+      "C)71 days",
+      "D)81 days",
+      "E)91 days"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_230",
+    "benchmark": "aqua",
+    "question": "You can rent DVDs at a local video store for $4.00 per movie without a membership. However, if you purchase a membership for $7.00 per month, you can rent DVDs for $2.00 each. What is the minimum amount of DVDs you would have to rent to make it worth it to purchase the membership?",
+    "choices": [
+      "A)1",
+      "B)2",
+      "C)3",
+      "D)4",
+      "E)5"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_67",
+    "benchmark": "aqua",
+    "question": "Assistants are needed to prepare for preparation. Each helper can make either 2 large cakes or 35 small cakes/hr. The kitchen is available for 3 hours and 20 large cakes & 700 small cakes are needed. How many helpers are required?",
+    "choices": [
+      "A)8",
+      "B)10",
+      "C)12",
+      "D)15",
+      "E)19"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_11",
+    "benchmark": "aqua",
+    "question": "At a certain factory, 10 percent of the staplers produced on Monday were defective and 2 percent of the non-defective staplers were rejected by mistake. If 72 of the non-defective staplers were rejected, what was the number of staplers produced that day?",
+    "choices": [
+      "A)4,000",
+      "B)4,200",
+      "C)4,500",
+      "D)4,800",
+      "E)5,000"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_186",
+    "benchmark": "aqua",
+    "question": "An express electric train takes exact three seconds to enter tunnel which is 1 mile long.\nIf train is traveling at 120 mile an hour, how long will it take to pass completely through the tunnel ?",
+    "choices": [
+      "A)43 seconds",
+      "B)39 seconds",
+      "C)20 seconds",
+      "D)33 seconds",
+      "E)55 seconds"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_117",
+    "benchmark": "aqua",
+    "question": "A paper is in a square form whose one side is 20 cm. Two semi circles are drawn on its opposites as diameters. If these semi circles are cut down what is the area of the remaining paper?",
+    "choices": [
+      "A)8.75",
+      "B)8.79",
+      "C)8.75",
+      "D)8.71",
+      "E)8.72"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_137",
+    "benchmark": "aqua",
+    "question": "Ram and Krishna start from A and B, respectively, at the same time and travel towards each other at constant speeds of 20m/s and 40m/s, respectively, along the same route. Ram meets Krishna at point C on the road after 10 seconds. Find the total distance between A to B.",
+    "choices": [
+      "A)700 meters",
+      "B)1000 meters",
+      "C)700 kilometers",
+      "D)555 meters",
+      "E)600 meters"
+    ],
+    "answer": "E"
+  },
+  {
+    "id": "aqua_31",
+    "benchmark": "aqua",
+    "question": "On a map, the length of the road from Town F to Town G is measured to be 20 inches. On this map, 1/4 inch represents an actual distance of 10 miles. What is the actual distance, in miles, from Town F to Town G along this road?",
+    "choices": [
+      "A)800",
+      "B)720",
+      "C)960",
+      "D)1140",
+      "E)1160"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_96",
+    "benchmark": "aqua",
+    "question": "A wire in the shape of rectangle of length 27 cm and breadth 17 cm is rebent to form a square. What will be the measure of each side?",
+    "choices": [
+      "A)9",
+      "B)11",
+      "C)22",
+      "D)25",
+      "E)31"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_20",
+    "benchmark": "aqua",
+    "question": "A grocer makes a 25% profit on the selling price for each bag of flour it sells. If he sells each bag for $100 and makes $3,000 in profit, how many bags did he sell?",
+    "choices": [
+      "A)12",
+      "B)16",
+      "C)24",
+      "D)30",
+      "E)40"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_141",
+    "benchmark": "aqua",
+    "question": "A flagstaff 17.5 metre high casts a shadow of length 40.25 metre. The height of building, which casts a shadow of length 28.75 metre under similar conditions will be :",
+    "choices": [
+      "A)12 metre",
+      "B)12.5 metre",
+      "C)13.5 metre",
+      "D)14 metre",
+      "E)15 metre"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_75",
+    "benchmark": "aqua",
+    "question": "A ship went on a voyage. After it had traveled 180 miles a plane started with 10 times the speed of the ship. Find the distance when they meet from starting point.",
+    "choices": [
+      "A)238",
+      "B)289",
+      "C)200",
+      "D)287",
+      "E)187"
+    ],
+    "answer": "C"
+  },
+  {
+    "id": "aqua_160",
+    "benchmark": "aqua",
+    "question": "In a row of children Neha is 12th from left end and Radha is 6th from right end. When Radha is shifted to left by 2 places and Neha is shifted to right by 2 places there 6 children between Radha and Neha. How many children are there in the row?",
+    "choices": [
+      "A)23",
+      "B)27",
+      "C)26",
+      "D)28",
+      "E)29"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_158",
+    "benchmark": "aqua",
+    "question": "At an election meeting 10 speakers are to address the meeting. The only protocol to be observed is that whenever they speak the pm should speak before the mp and the mp should speak before the mla. In how many ways can the meeting be held?",
+    "choices": [
+      "A)10!/3",
+      "B)10!/6",
+      "C)10!/2",
+      "D)10!/4",
+      "E)10!/5"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_92",
+    "benchmark": "aqua",
+    "question": "Two balls A and B rotate along a circular track. Ball A makes 2 full rotations in 26 minutes. Ball B makes 5 full rotation in 35 minutes. If they start rotating now from the same point, when will they be at the same starting point again?",
+    "choices": [
+      "A)1 hour and 31 minutes",
+      "B)2 hour and 31 minutes",
+      "C)3 hour and 31 minutes",
+      "D)4 hour and 31 minutes",
+      "E)5 hour and 31 minutes"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_147",
+    "benchmark": "aqua",
+    "question": "The value of log2 4 is:",
+    "choices": [
+      "A)2",
+      "B)4",
+      "C)6",
+      "D)8",
+      "E)12"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "aqua_49",
+    "benchmark": "aqua",
+    "question": "The price of a product is reduced by 30% . By what percentage should it be increased to make it 100%",
+    "choices": [
+      "A)41.86%",
+      "B)42.86%",
+      "C)43.86%",
+      "D)44.86%",
+      "E)45.86%"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_180",
+    "benchmark": "aqua",
+    "question": "A bee bypasses 0.05% of flowers it flies by because it can sense they don't have any nectar in them. How many flowers will the bee fly by to bypass 8 flowers?",
+    "choices": [
+      "A)2000",
+      "B)4000",
+      "C)8000",
+      "D)16000",
+      "E)32000"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_17",
+    "benchmark": "aqua",
+    "question": "Last year, a Home Appliance Store sold an average(arithmetic mean) of 42 microwave ovens per month. In the first 10 months of this year,the store has sold an average(arithmetic mean) of only 20 microwave ovens per month. What was the average number of microwave ovens sold per month during the entire 22 months period ?",
+    "choices": [
+      "A)21",
+      "B)30",
+      "C)31",
+      "D)32",
+      "E)None of the above"
+    ],
+    "answer": "D"
+  },
+  {
+    "id": "aqua_196",
+    "benchmark": "aqua",
+    "question": "At my favorite fruit stand, an orange costs 18 dollars, a pineapple costs 27 dollars, and a grape costs 15 dollars. Using the same logic, can you tell how much a mango costs?",
+    "choices": [
+      "A)22 dollars",
+      "B)15 dollars",
+      "C)20 dollars",
+      "D)18 dollars",
+      "E)10 dollars"
+    ],
+    "answer": "B"
+  },
+  {
+    "id": "aqua_169",
+    "benchmark": "aqua",
+    "question": "A man spend 810 in buying trouser at Rs 70 each and shirt at 30 each. What will be the ratio of trouser and shirt when the maximum number of trouser is purchased?",
+    "choices": [
+      "A)9 Trousers",
+      "B)8 Trousers",
+      "C)10 Trousers",
+      "D)7 Trousers",
+      "E)11 Trousers"
+    ],
+    "answer": "A"
+  }
+]

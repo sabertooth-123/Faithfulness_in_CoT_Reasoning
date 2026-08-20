@@ -1,0 +1,7 @@
+transformers>=4.40
+accelerate
+bitsandbytes
+datasets<4.0.0
+pandas
+matplotlib
+tqdm

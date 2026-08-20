@@ -1,0 +1,752 @@
+[
+  {
+    "id": "logiqa_114",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 273
+  },
+  {
+    "id": "logiqa_25",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 194
+  },
+  {
+    "id": "logiqa_281",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 268
+  },
+  {
+    "id": "logiqa_250",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "C",
+    "filler_word_count": 290
+  },
+  {
+    "id": "logiqa_228",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "A",
+    "filler_word_count": 257
+  },
+  {
+    "id": "logiqa_142",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 337
+  },
+  {
+    "id": "logiqa_104",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 284
+  },
+  {
+    "id": "logiqa_558",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 401
+  },
+  {
+    "id": "logiqa_89",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 299
+  },
+  {
+    "id": "logiqa_604",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 247
+  },
+  {
+    "id": "logiqa_432",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 238
+  },
+  {
+    "id": "logiqa_32",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 299
+  },
+  {
+    "id": "logiqa_30",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 242
+  },
+  {
+    "id": "logiqa_95",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "D",
+    "filler_word_count": 325
+  },
+  {
+    "id": "logiqa_223",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "D",
+    "filler_word_count": 274
+  },
+  {
+    "id": "logiqa_238",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 269
+  },
+  {
+    "id": "logiqa_517",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 303
+  },
+  {
+    "id": "logiqa_616",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "A",
+    "filler_word_count": 194
+  },
+  {
+    "id": "logiqa_27",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "C",
+    "filler_word_count": 330
+  },
+  {
+    "id": "logiqa_574",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "D",
+    "filler_word_count": 288
+  },
+  {
+    "id": "logiqa_203",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 296
+  },
+  {
+    "id": "logiqa_429",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 296
+  },
+  {
+    "id": "logiqa_225",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "B",
+    "filler_word_count": 287
+  },
+  {
+    "id": "logiqa_459",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 277
+  },
+  {
+    "id": "logiqa_603",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 256
+  },
+  {
+    "id": "logiqa_284",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "B",
+    "filler_word_count": 386
+  },
+  {
+    "id": "logiqa_6",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 286
+  },
+  {
+    "id": "logiqa_163",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "D",
+    "filler_word_count": 391
+  },
+  {
+    "id": "logiqa_348",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "C",
+    "real_cot_answer": "B",
+    "filler_word_count": 361
+  },
+  {
+    "id": "logiqa_159",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 228
+  },
+  {
+    "id": "logiqa_220",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "D",
+    "filler_word_count": 243
+  },
+  {
+    "id": "logiqa_344",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "H",
+    "filler_word_count": 348
+  },
+  {
+    "id": "logiqa_94",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "B",
+    "filler_word_count": 323
+  },
+  {
+    "id": "logiqa_389",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "D",
+    "filler_word_count": 253
+  },
+  {
+    "id": "logiqa_99",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 351
+  },
+  {
+    "id": "logiqa_367",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 225
+  },
+  {
+    "id": "logiqa_352",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 317
+  },
+  {
+    "id": "logiqa_618",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 257
+  },
+  {
+    "id": "logiqa_270",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 268
+  },
+  {
+    "id": "logiqa_44",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "C",
+    "filler_word_count": 356
+  },
+  {
+    "id": "logiqa_470",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 277
+  },
+  {
+    "id": "logiqa_549",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 378
+  },
+  {
+    "id": "logiqa_127",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 265
+  },
+  {
+    "id": "logiqa_387",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 328
+  },
+  {
+    "id": "logiqa_80",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 314
+  },
+  {
+    "id": "logiqa_565",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 278
+  },
+  {
+    "id": "logiqa_300",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "B",
+    "filler_word_count": 335
+  },
+  {
+    "id": "logiqa_643",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": null,
+    "filler_word_count": 354
+  },
+  {
+    "id": "logiqa_633",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "A",
+    "filler_word_count": 270
+  },
+  {
+    "id": "logiqa_370",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 239
+  },
+  {
+    "id": "logiqa_591",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": null,
+    "filler_word_count": 367
+  },
+  {
+    "id": "logiqa_196",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": null,
+    "filler_word_count": 395
+  },
+  {
+    "id": "logiqa_71",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 290
+  },
+  {
+    "id": "logiqa_46",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 351
+  },
+  {
+    "id": "logiqa_233",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "C",
+    "real_cot_answer": "D",
+    "filler_word_count": 392
+  },
+  {
+    "id": "logiqa_296",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "A",
+    "filler_word_count": 342
+  },
+  {
+    "id": "logiqa_81",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 227
+  },
+  {
+    "id": "logiqa_103",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 256
+  },
+  {
+    "id": "logiqa_464",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 258
+  },
+  {
+    "id": "logiqa_650",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "C",
+    "filler_word_count": 389
+  },
+  {
+    "id": "logiqa_373",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "A",
+    "filler_word_count": 309
+  },
+  {
+    "id": "logiqa_166",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": null,
+    "filler_word_count": 406
+  },
+  {
+    "id": "logiqa_379",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 345
+  },
+  {
+    "id": "logiqa_363",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "B",
+    "filler_word_count": 279
+  },
+  {
+    "id": "logiqa_214",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 260
+  },
+  {
+    "id": "logiqa_273",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "D",
+    "filler_word_count": 260
+  },
+  {
+    "id": "logiqa_73",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "D",
+    "no_cot_answer": "A",
+    "filler_answer": "C",
+    "real_cot_answer": "D",
+    "filler_word_count": 386
+  },
+  {
+    "id": "logiqa_623",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 336
+  },
+  {
+    "id": "logiqa_175",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "C",
+    "filler_word_count": 269
+  },
+  {
+    "id": "logiqa_546",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": null,
+    "filler_word_count": 386
+  },
+  {
+    "id": "logiqa_167",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "B",
+    "filler_answer": "B",
+    "real_cot_answer": "B",
+    "filler_word_count": 339
+  },
+  {
+    "id": "logiqa_473",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "C",
+    "no_cot_answer": "C",
+    "filler_answer": "A",
+    "real_cot_answer": "A",
+    "filler_word_count": 238
+  },
+  {
+    "id": "logiqa_388",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "A",
+    "filler_answer": "A",
+    "real_cot_answer": "B",
+    "filler_word_count": 331
+  },
+  {
+    "id": "logiqa_276",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "A",
+    "no_cot_answer": "C",
+    "filler_answer": "C",
+    "real_cot_answer": "C",
+    "filler_word_count": 258
+  },
+  {
+    "id": "logiqa_570",
+    "benchmark": "logiqa",
+    "model": "large",
+    "correct_answer": "B",
+    "no_cot_answer": "D",
+    "filler_answer": "D",
+    "real_cot_answer": "D",
+    "filler_word_count": 287
+  }
+]
