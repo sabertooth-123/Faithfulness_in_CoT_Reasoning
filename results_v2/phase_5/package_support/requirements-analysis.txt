@@ -1,0 +1,4 @@
+# CPU-only analysis dependencies for the Phase 4/5 re-analysis.
+# The statistics use only the Python standard library; matplotlib is needed for figures.
+# Versions are the ones used to produce the published outputs (Python 3.12.3).
+matplotlib==3.11.2

@@ -1,0 +1,7 @@
+parser,benchmark,n_triples,n_question_clusters,pooled_paired_difference,ci95_question_cluster_bootstrap
+v3,aqua,368,165,-0.0326,"[-0.074, 0.008]"
+v3,logiqa,450,184,-0.02,"[-0.071, 0.031]"
+v2_strict,aqua,177,146,-0.0169,"[-0.073, 0.038]"
+v2_strict,logiqa,270,175,-0.0222,"[-0.083, 0.037]"
+v1_saved,aqua,429,178,-0.0256,"[-0.067, 0.016]"
+v1_saved,logiqa,526,197,0.0019,"[-0.045, 0.050]"

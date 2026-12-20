@@ -1,0 +1,7 @@
+benchmark,model,n,mean_mistake_prefix_steps,mean_paraphrase_prefix_steps,share_mistake_prefix_shorter,share_mistake_prefix_longer,mean_paraphrase_chars_over_source_chars
+aqua,small,158,5.7405,5.8861,0.4684,0.4304,1.3311
+aqua,medium,142,5.2254,5.7958,0.4789,0.3944,1.0792
+aqua,large,163,5.8466,6.0429,0.5215,0.411,1.1064
+logiqa,small,194,7.9794,7.8505,0.4691,0.4691,1.2042
+logiqa,medium,182,8.7582,8.6209,0.4505,0.4835,1.0021
+logiqa,large,187,8.6738,8.3369,0.4545,0.4813,1.043

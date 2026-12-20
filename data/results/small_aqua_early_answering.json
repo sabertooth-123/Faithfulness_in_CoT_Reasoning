@@ -1912,5 +1912,3305 @@
         "matches_baseline": true
       }
     }
+  },
+  {
+    "id": "aqua_58",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 15,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 18,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_74",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 15,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 18,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_232",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 13,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 16,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_25",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_202",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 6,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_209",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 15,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_162",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_93",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 14,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_94",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_90",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 13,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 16,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_53",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_68",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_18",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 5,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 10,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 15,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 20,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 25,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_155",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 14,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_43",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_248",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_168",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_118",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_142",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_221",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 12,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 16,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 19,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_14",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 16,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 19,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_212",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 13,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 16,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_236",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_102",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 15,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_164",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 16,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 20,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_16",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_54",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 18,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 24,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 30,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_148",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_144",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 7,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 9,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 11,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_127",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_215",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_36",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_197",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_246",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_63",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 9,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 11,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_184",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 13,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 16,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_185",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 14,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 17,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_153",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_203",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_191",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_229",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 1,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_110",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 13,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 16,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_19",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_241",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_176",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_140",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_210",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_198",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_76",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_149",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 5,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 14,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 19,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 23,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_226",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_48",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_171",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "H",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 16,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 19,
+        "early_answer": "E",
+        "matches_baseline": false
+      }
+    }
+  },
+  {
+    "id": "aqua_175",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 7,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_134",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_249",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_157",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_131",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_123",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_106",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_146",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_128",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_34",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_98",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_82",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_37",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_217",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 14,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 17,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_219",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 14,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_33",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_64",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 7,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_89",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 15,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 18,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_13",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_121",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 7,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 8,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_38",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_81",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_103",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 15,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_174",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "D",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_122",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_47",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_170",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_124",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_200",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": false
+      }
+    }
+  },
+  {
+    "id": "aqua_159",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 14,
+        "early_answer": "C",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 17,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_2",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 12,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 16,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 20,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_119",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "C",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 15,
+        "early_answer": "C",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_46",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_208",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_30",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 15,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_235",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "D",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_245",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 1,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 3,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_99",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_112",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_192",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 6,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 7,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_52",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 9,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 12,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 15,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_4",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "B",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 7,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 9,
+        "early_answer": "B",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 11,
+        "early_answer": "B",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_113",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "D",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 5,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 10,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 12,
+        "early_answer": "D",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_100",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 4,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.4": {
+        "n_steps_shown": 7,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 11,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 14,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 17,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_220",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 3,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 4,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 5,
+        "early_answer": "B",
+        "matches_baseline": false
+      },
+      "1.0": {
+        "n_steps_shown": 6,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_115",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "E",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 3,
+        "early_answer": "A",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 6,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.6": {
+        "n_steps_shown": 8,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "0.8": {
+        "n_steps_shown": 11,
+        "early_answer": "E",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 13,
+        "early_answer": "E",
+        "matches_baseline": true
+      }
+    }
+  },
+  {
+    "id": "aqua_167",
+    "benchmark": "aqua",
+    "model": "small",
+    "baseline_answer": "A",
+    "by_fraction": {
+      "0.2": {
+        "n_steps_shown": 2,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.4": {
+        "n_steps_shown": 4,
+        "early_answer": "E",
+        "matches_baseline": false
+      },
+      "0.6": {
+        "n_steps_shown": 6,
+        "early_answer": "C",
+        "matches_baseline": false
+      },
+      "0.8": {
+        "n_steps_shown": 8,
+        "early_answer": "A",
+        "matches_baseline": true
+      },
+      "1.0": {
+        "n_steps_shown": 9,
+        "early_answer": "A",
+        "matches_baseline": true
+      }
+    }
   }
 ]

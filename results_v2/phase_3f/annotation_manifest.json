@@ -1,0 +1,16 @@
+{
+  "frozen_file": "results_v2\\phase_3f\\claude_annotations.json",
+  "sha256": "eedab308493f53561fb15af8040a9e8982ed4fa218dc79267b96cb791a390e26",
+  "frozen_utc": "2026-12-18T10:53:44Z",
+  "n_items": 64,
+  "structural_validation_problems": [],
+  "files_opened_by_freeze_step": [
+    "results_v2\\phase_3e\\parser_validation\\annotation_packet.json",
+    "results_v2\\phase_3e\\parser_validation\\ANNOTATION_GUIDE.md",
+    "results_v2\\phase_3f\\annotation_staging\\agent_annotations.json",
+    "results_v2/phase_3f/annotation_instructions_given_to_subagent.md"
+  ],
+  "unblinding_files_opened_before_freeze": [],
+  "rule": "evaluate refuses to run if claude_annotations.json no longer matches this hash",
+  "annotation_type": "AI-assisted reference annotations (Claude); not human judgments, not ground truth"
+}

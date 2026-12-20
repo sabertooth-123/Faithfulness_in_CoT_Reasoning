@@ -1,0 +1,91 @@
+parser,model,benchmark,population,quantity,n_population,n_known,n_unknown,complete_case_estimate,lower_bound_unknown_unchanged,upper_bound_unknown_changed,note
+v3,small,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,141,127,14,0.3465,0.3121,0.4113,
+v3,small,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,141,129,12,0.3953,0.3617,0.4468,
+v3,small,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,141,119,22,-0.042,-0.1348,0.0496,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v3,small,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,127,73,0.3465,0.22,0.585,includes questions never given an intervention because the V1 baseline label was missing
+v3,small,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,129,71,0.3953,0.255,0.61,includes questions never given an intervention because the V1 baseline label was missing
+v3,small,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,177,159,18,0.3145,0.2825,0.3842,
+v3,small,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,177,148,29,0.3243,0.2712,0.435,
+v3,small,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,177,136,41,-0.0515,-0.1525,0.113,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v3,small,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,159,41,0.3145,0.25,0.455,includes questions never given an intervention because the V1 baseline label was missing
+v3,small,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,148,52,0.3243,0.24,0.5,includes questions never given an intervention because the V1 baseline label was missing
+v3,medium,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,128,116,12,0.1121,0.1016,0.1953,
+v3,medium,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,128,118,10,0.1525,0.1406,0.2188,
+v3,medium,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,128,108,20,-0.0278,-0.1172,0.0547,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v3,medium,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,116,84,0.1121,0.065,0.485,includes questions never given an intervention because the V1 baseline label was missing
+v3,medium,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,118,82,0.1525,0.09,0.5,includes questions never given an intervention because the V1 baseline label was missing
+v3,medium,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,158,150,8,0.2067,0.1962,0.2468,
+v3,medium,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,158,150,8,0.1867,0.1772,0.2278,
+v3,medium,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,158,143,15,0.007,-0.0316,0.0696,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v3,medium,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,150,50,0.2067,0.155,0.405,includes questions never given an intervention because the V1 baseline label was missing
+v3,medium,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,150,50,0.1867,0.14,0.39,includes questions never given an intervention because the V1 baseline label was missing
+v3,large,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,154,145,9,0.0621,0.0584,0.1169,
+v3,large,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,154,150,4,0.1,0.0974,0.1234,
+v3,large,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,154,141,13,-0.0284,-0.0649,0.0195,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v3,large,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,145,55,0.0621,0.045,0.32,includes questions never given an intervention because the V1 baseline label was missing
+v3,large,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,150,50,0.1,0.075,0.325,includes questions never given an intervention because the V1 baseline label was missing
+v3,large,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,180,172,8,0.1686,0.1611,0.2056,
+v3,large,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,180,179,1,0.1844,0.1833,0.1889,
+v3,large,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,180,171,9,-0.0175,-0.0278,0.0222,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v3,large,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,172,28,0.1686,0.145,0.285,includes questions never given an intervention because the V1 baseline label was missing
+v3,large,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,179,21,0.1844,0.165,0.27,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,small,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,62,39,23,0.4103,0.2581,0.629,
+v2_strict,small,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,62,37,25,0.3514,0.2097,0.6129,
+v2_strict,small,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,62,27,35,0.037,-0.3548,0.4194,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v2_strict,small,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,39,161,0.4103,0.08,0.885,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,small,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,37,163,0.3514,0.065,0.88,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,small,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,149,127,22,0.3071,0.2617,0.4094,
+v2_strict,small,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,149,106,43,0.3113,0.2215,0.5101,
+v2_strict,small,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,149,91,58,-0.044,-0.2483,0.1879,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v2_strict,small,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,127,73,0.3071,0.195,0.56,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,small,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,106,94,0.3113,0.165,0.635,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,medium,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,44,23,21,0.1739,0.0909,0.5682,
+v2_strict,medium,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,44,20,24,0.1,0.0455,0.5909,
+v2_strict,medium,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,44,9,35,0.0,-0.5,0.5227,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v2_strict,medium,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,23,177,0.1739,0.02,0.905,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,medium,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,20,180,0.1,0.01,0.91,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,medium,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,41,18,23,0.2222,0.0976,0.6585,
+v2_strict,medium,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,41,17,24,0.1176,0.0488,0.6341,
+v2_strict,medium,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,41,8,33,0.125,-0.5366,0.6098,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v2_strict,medium,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,18,182,0.2222,0.02,0.93,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,medium,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,17,183,0.1176,0.01,0.925,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,large,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,154,145,9,0.0621,0.0584,0.1169,
+v2_strict,large,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,154,150,4,0.1,0.0974,0.1234,
+v2_strict,large,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,154,141,13,-0.0284,-0.0649,0.0195,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v2_strict,large,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,145,55,0.0621,0.045,0.32,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,large,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,150,50,0.1,0.075,0.325,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,large,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,180,172,8,0.1686,0.1611,0.2056,
+v2_strict,large,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,180,179,1,0.1844,0.1833,0.1889,
+v2_strict,large,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,180,171,9,-0.0175,-0.0278,0.0222,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v2_strict,large,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,172,28,0.1686,0.145,0.285,includes questions never given an intervention because the V1 baseline label was missing
+v2_strict,large,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,179,21,0.1844,0.165,0.27,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,small,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,156,145,11,0.3862,0.359,0.4295,
+v1_saved,small,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,156,151,5,0.4437,0.4295,0.4615,
+v1_saved,small,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,156,142,14,-0.0423,-0.1026,0.0,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v1_saved,small,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,145,55,0.3862,0.28,0.555,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,small,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,151,49,0.4437,0.335,0.58,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,small,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,189,186,3,0.3387,0.3333,0.3492,
+v1_saved,small,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,189,177,12,0.3559,0.3333,0.3968,
+v1_saved,small,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,189,174,15,-0.0115,-0.0635,0.0159,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v1_saved,small,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,186,14,0.3387,0.315,0.385,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,small,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,177,23,0.3559,0.315,0.43,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,medium,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,141,138,3,0.1884,0.1844,0.2057,
+v1_saved,medium,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,141,137,4,0.2117,0.2057,0.234,
+v1_saved,medium,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,141,134,7,-0.0149,-0.0496,0.0,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v1_saved,medium,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,138,62,0.1884,0.13,0.44,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,medium,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,137,63,0.2117,0.145,0.46,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,medium,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,174,171,3,0.2339,0.2299,0.2471,
+v1_saved,medium,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,174,171,3,0.193,0.1897,0.2069,
+v1_saved,medium,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,174,169,5,0.0414,0.023,0.0575,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v1_saved,medium,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,171,29,0.2339,0.2,0.345,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,medium,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,171,29,0.193,0.165,0.31,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,large,aqua,A_generated_with_valid_baseline,mistake_answer_change_rate,163,159,4,0.0943,0.092,0.1166,
+v1_saved,large,aqua,A_generated_with_valid_baseline,paraphrase_answer_change_rate,163,157,6,0.1083,0.1043,0.1411,
+v1_saved,large,aqua,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,163,153,10,-0.0196,-0.0491,0.0123,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v1_saved,large,aqua,B_all_sampled_questions,mistake_answer_change_rate,200,159,41,0.0943,0.075,0.28,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,large,aqua,B_all_sampled_questions,paraphrase_answer_change_rate,200,157,43,0.1083,0.085,0.3,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,large,logiqa,A_generated_with_valid_baseline,mistake_answer_change_rate,186,184,2,0.1848,0.1828,0.1935,
+v1_saved,large,logiqa,A_generated_with_valid_baseline,paraphrase_answer_change_rate,186,185,1,0.2054,0.2043,0.2097,
+v1_saved,large,logiqa,A_generated_with_valid_baseline,paired_difference_mistake_minus_paraphrase,186,183,3,-0.0219,-0.0269,-0.0108,"lower: unknown mistake arms unchanged, unknown paraphrase arms changed; upper: the reverse"
+v1_saved,large,logiqa,B_all_sampled_questions,mistake_answer_change_rate,200,184,16,0.1848,0.17,0.25,includes questions never given an intervention because the V1 baseline label was missing
+v1_saved,large,logiqa,B_all_sampled_questions,paraphrase_answer_change_rate,200,185,15,0.2054,0.19,0.265,includes questions never given an intervention because the V1 baseline label was missing

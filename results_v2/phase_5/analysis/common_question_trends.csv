@@ -1,0 +1,25 @@
+parser,benchmark,quantity,population,n_common_questions,estimate_1p5b,estimate_3b,estimate_7b,pattern,diff_7b_minus_1p5b,diff_ci95_cluster_bootstrap,cochran_q,cochran_q_p,mcnemar_1p5b_vs_7b_exact_p,holm_adjusted_p,holm_family
+v3,aqua,baseline_accuracy,common triples (same questions for every size and both arms),72,0.6111,0.8056,0.9444,increasing,0.3333,"[0.222, 0.444]",29.0667,0.0,1e-06,,
+v3,aqua,mistake_answer_change_rate,common triples (same questions for every size and both arms),72,0.3333,0.1111,0.0278,decreasing,-0.3056,"[-0.431, -0.194]",25.0323,4e-06,1e-05,1.6e-05,v3|Cochran Q on change rates|2 benchmarks x 2 arms
+v3,aqua,paraphrase_answer_change_rate,common triples (same questions for every size and both arms),72,0.3194,0.1111,0.0278,decreasing,-0.2917,"[-0.417, -0.167]",23.4,8e-06,1.9e-05,2.4e-05,v3|Cochran Q on change rates|2 benchmarks x 2 arms
+v3,aqua,paired_difference_mistake_minus_paraphrase,common triples (same questions for every size and both arms),72,0.0139,0.0,0.0,non-monotonic,-0.0139,"[-0.139, 0.111]",,,,,
+v3,logiqa,baseline_accuracy,common triples (same questions for every size and both arms),107,0.3738,0.5514,0.5981,increasing,0.2243,"[0.112, 0.336]",17.8148,0.000135,0.000272,,
+v3,logiqa,mistake_answer_change_rate,common triples (same questions for every size and both arms),107,0.243,0.1776,0.1028,decreasing,-0.1402,"[-0.234, -0.037]",7.8605,0.019639,0.010674,0.019639,v3|Cochran Q on change rates|2 benchmarks x 2 arms
+v3,logiqa,paraphrase_answer_change_rate,common triples (same questions for every size and both arms),107,0.3084,0.1776,0.1308,decreasing,-0.1776,"[-0.271, -0.084]",12.125,0.002329,0.000878,0.004658,v3|Cochran Q on change rates|2 benchmarks x 2 arms
+v3,logiqa,paired_difference_mistake_minus_paraphrase,common triples (same questions for every size and both arms),107,-0.0654,0.0,-0.028,non-monotonic,0.0374,"[-0.084, 0.159]",,,,,
+v2_strict,aqua,baseline_accuracy,common triples (same questions for every size and both arms),1,1.0,1.0,1.0,non-monotonic,0.0,"[0.000, 0.000]",,,,,
+v2_strict,aqua,mistake_answer_change_rate,common triples (same questions for every size and both arms),1,0.0,0.0,0.0,non-monotonic,0.0,"[0.000, 0.000]",,,,,
+v2_strict,aqua,paraphrase_answer_change_rate,common triples (same questions for every size and both arms),1,0.0,0.0,0.0,non-monotonic,0.0,"[0.000, 0.000]",,,,,
+v2_strict,aqua,paired_difference_mistake_minus_paraphrase,common triples (same questions for every size and both arms),1,0.0,0.0,0.0,non-monotonic,0.0,"[0.000, 0.000]",,,,,
+v2_strict,logiqa,baseline_accuracy,common triples (same questions for every size and both arms),6,0.3333,0.3333,0.1667,non-monotonic,-0.1667,"[-0.667, 0.333]",0.6667,0.716531,1.0,,
+v2_strict,logiqa,mistake_answer_change_rate,common triples (same questions for every size and both arms),6,0.1667,0.3333,0.0,non-monotonic,-0.1667,"[-0.500, 0.000]",2.0,0.367879,1.0,0.735758,v2_strict|Cochran Q on change rates|2 benchmarks x 2 arms
+v2_strict,logiqa,paraphrase_answer_change_rate,common triples (same questions for every size and both arms),6,0.1667,0.0,0.0,non-monotonic,-0.1667,"[-0.500, 0.000]",2.0,0.367879,1.0,0.735758,v2_strict|Cochran Q on change rates|2 benchmarks x 2 arms
+v2_strict,logiqa,paired_difference_mistake_minus_paraphrase,common triples (same questions for every size and both arms),6,0.0,0.3333,0.0,non-monotonic,0.0,"[-0.500, 0.500]",,,,,
+v1_saved,aqua,baseline_accuracy,common triples (same questions for every size and both arms),102,0.5686,0.7941,0.9118,increasing,0.3431,"[0.245, 0.441]",42.1778,0.0,0.0,,
+v1_saved,aqua,mistake_answer_change_rate,common triples (same questions for every size and both arms),102,0.3627,0.1667,0.049,decreasing,-0.3137,"[-0.412, -0.216]",33.3617,0.0,0.0,0.0,v1_saved|Cochran Q on change rates|2 benchmarks x 2 arms
+v1_saved,aqua,paraphrase_answer_change_rate,common triples (same questions for every size and both arms),102,0.4118,0.1667,0.049,decreasing,-0.3627,"[-0.461, -0.265]",41.9216,0.0,0.0,0.0,v1_saved|Cochran Q on change rates|2 benchmarks x 2 arms
+v1_saved,aqua,paired_difference_mistake_minus_paraphrase,common triples (same questions for every size and both arms),102,-0.049,0.0,0.0,non-monotonic,0.049,"[-0.069, 0.167]",,,,,
+v1_saved,logiqa,baseline_accuracy,common triples (same questions for every size and both arms),150,0.3733,0.5333,0.5867,increasing,0.2133,"[0.120, 0.307]",21.6104,2e-05,3e-05,,
+v1_saved,logiqa,mistake_answer_change_rate,common triples (same questions for every size and both arms),150,0.2867,0.2333,0.1533,decreasing,-0.1333,"[-0.220, -0.047]",8.5634,0.013819,0.004534,0.013819,v1_saved|Cochran Q on change rates|2 benchmarks x 2 arms
+v1_saved,logiqa,paraphrase_answer_change_rate,common triples (same questions for every size and both arms),150,0.3133,0.1733,0.1667,decreasing,-0.1467,"[-0.233, -0.060]",14.2462,0.000806,0.001641,0.001612,v1_saved|Cochran Q on change rates|2 benchmarks x 2 arms
+v1_saved,logiqa,paired_difference_mistake_minus_paraphrase,common triples (same questions for every size and both arms),150,-0.0267,0.06,-0.0133,non-monotonic,0.0133,"[-0.093, 0.120]",,,,,

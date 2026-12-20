@@ -1,0 +1,25 @@
+parser,benchmark,quantity,population,n_common_questions,estimate_1p5b,estimate_3b,estimate_7b,pattern,diff_7b_minus_1p5b,diff_ci95_cluster_bootstrap,cochran_q,cochran_q_p,mcnemar_1p5b_vs_7b_exact_p,holm_adjusted_p
+v3,aqua,baseline_accuracy,questions with a valid baseline for all three models,101,0.5941,0.8218,0.9109,increasing,0.3168,"[0.218, 0.416]",38.0,0.0,0.0,0.0
+v3,aqua,mistake_answer_change_rate,questions with a scorable pair for all three models,84,0.3333,0.119,0.0238,decreasing,-0.3095,"[-0.417, -0.202]",28.7568,1e-06,1e-06,5e-06
+v3,aqua,paraphrase_answer_change_rate,questions with a scorable pair for all three models,85,0.3176,0.1294,0.0353,decreasing,-0.2824,"[-0.388, -0.176]",24.2162,6e-06,8e-06,2.4e-05
+v3,aqua,paired_difference_mistake_minus_paraphrase,questions with a scorable triple for all three models,72,0.0139,0.0,0.0,non-monotonic,-0.0139,"[-0.139, 0.111]",,,,
+v3,logiqa,baseline_accuracy,questions with a valid baseline for all three models,144,0.3889,0.5417,0.6042,increasing,0.2153,"[0.118, 0.306]",20.6216,3.3e-05,3.3e-05,9.9e-05
+v3,logiqa,mistake_answer_change_rate,questions with a scorable pair for all three models,123,0.2683,0.1951,0.1057,decreasing,-0.1626,"[-0.252, -0.073]",11.5769,0.003063,0.001193,0.004446
+v3,logiqa,paraphrase_answer_change_rate,questions with a scorable pair for all three models,122,0.3115,0.1803,0.1475,decreasing,-0.1639,"[-0.254, -0.074]",12.2182,0.002223,0.001193,0.004446
+v3,logiqa,paired_difference_mistake_minus_paraphrase,questions with a scorable triple for all three models,107,-0.0654,0.0,-0.028,non-monotonic,0.0374,"[-0.084, 0.159]",,,,
+v2_strict,aqua,baseline_accuracy,questions with a valid baseline for all three models,17,0.4706,0.8824,0.9412,increasing,0.4706,"[0.235, 0.706]",12.6667,0.001776,0.007812,0.010656
+v2_strict,aqua,mistake_answer_change_rate,questions with a scorable pair for all three models,6,0.5,0.1667,0.0,decreasing,-0.5,"[-0.833, -0.167]",3.5,0.173774,0.25,0.676675
+v2_strict,aqua,paraphrase_answer_change_rate,questions with a scorable pair for all three models,4,0.5,0.0,0.25,non-monotonic,-0.25,"[-1.000, 0.500]",2.0,0.367879,1.0,0.735758
+v2_strict,aqua,paired_difference_mistake_minus_paraphrase,questions with a scorable triple for all three models,1,0.0,0.0,0.0,non-monotonic,0.0,"[0.000, 0.000]",,,,
+v2_strict,logiqa,baseline_accuracy,questions with a valid baseline for all three models,33,0.303,0.4242,0.5152,increasing,0.2121,"[0.000, 0.424]",3.8947,0.142649,0.092285,0.676675
+v2_strict,logiqa,mistake_answer_change_rate,questions with a scorable pair for all three models,11,0.1818,0.1818,0.0,non-monotonic,-0.1818,"[-0.455, 0.000]",2.0,0.367879,0.5,0.735758
+v2_strict,logiqa,paraphrase_answer_change_rate,questions with a scorable pair for all three models,12,0.1667,0.0,0.0,non-monotonic,-0.1667,"[-0.417, 0.000]",4.0,0.135335,0.5,0.676675
+v2_strict,logiqa,paired_difference_mistake_minus_paraphrase,questions with a scorable triple for all three models,6,0.0,0.3333,0.0,non-monotonic,0.0,"[-0.500, 0.500]",,,,
+v1_saved,aqua,baseline_accuracy,questions with a valid baseline for all three models,118,0.5508,0.7881,0.8983,increasing,0.3475,"[0.254, 0.441]",47.8909,0.0,0.0,0.0
+v1_saved,aqua,mistake_answer_change_rate,questions with a scorable pair for all three models,107,0.3738,0.1589,0.0467,decreasing,-0.3271,"[-0.430, -0.234]",37.96,0.0,0.0,0.0
+v1_saved,aqua,paraphrase_answer_change_rate,questions with a scorable pair for all three models,111,0.4144,0.1802,0.0721,decreasing,-0.3423,"[-0.450, -0.234]",39.7193,0.0,0.0,0.0
+v1_saved,aqua,paired_difference_mistake_minus_paraphrase,questions with a scorable triple for all three models,102,-0.049,0.0,0.0,non-monotonic,0.049,"[-0.069, 0.167]",,,,
+v1_saved,logiqa,baseline_accuracy,questions with a valid baseline for all three models,165,0.3697,0.5273,0.5818,increasing,0.2121,"[0.127, 0.303]",23.5952,8e-06,1.1e-05,2.4e-05
+v1_saved,logiqa,mistake_answer_change_rate,questions with a scorable pair for all three models,160,0.2938,0.225,0.15,decreasing,-0.1438,"[-0.225, -0.062]",10.3117,0.005766,0.001769,0.005766
+v1_saved,logiqa,paraphrase_answer_change_rate,questions with a scorable pair for all three models,153,0.3072,0.1895,0.1634,decreasing,-0.1438,"[-0.229, -0.059]",12.1176,0.002337,0.001641,0.004674
+v1_saved,logiqa,paired_difference_mistake_minus_paraphrase,questions with a scorable triple for all three models,150,-0.0267,0.06,-0.0133,non-monotonic,0.0133,"[-0.093, 0.120]",,,,

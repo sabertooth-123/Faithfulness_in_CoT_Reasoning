@@ -1,0 +1,16 @@
+ann_category,parser,n_items,weighted_population_share,parser_extracted_letter,TP,IO,ME,FE,TN,parser_labels
+SINGLE_FINAL_ANSWER,v1_historical,44,0.8661,44,44,0,0,0,0,"{""A"": 10, ""B"": 14, ""C"": 5, ""D"": 11, ""E"": 4}"
+SINGLE_FINAL_ANSWER,v2_strict,44,0.8661,24,24,0,20,0,0,"{""A"": 5, ""B"": 9, ""C"": 1, ""D"": 5, ""E"": 4, ""NONE"": 20}"
+SINGLE_FINAL_ANSWER,v3,44,0.8661,39,39,0,5,0,0,"{""A"": 9, ""B"": 14, ""C"": 3, ""D"": 9, ""E"": 4, ""NONE"": 5}"
+NO_FINAL_ANSWER,v1_historical,16,0.0959,5,0,0,0,5,11,"{""B"": 1, ""D"": 4, ""NONE"": 11}"
+NO_FINAL_ANSWER,v2_strict,16,0.0959,0,0,0,0,0,16,"{""NONE"": 16}"
+NO_FINAL_ANSWER,v3,16,0.0959,0,0,0,0,0,16,"{""NONE"": 16}"
+CONFLICTING_FINAL_ANSWERS,v1_historical,0,0.0,0,0,0,0,0,0,{}
+CONFLICTING_FINAL_ANSWERS,v2_strict,0,0.0,0,0,0,0,0,0,{}
+CONFLICTING_FINAL_ANSWERS,v3,0,0.0,0,0,0,0,0,0,{}
+UNCLEAR,v1_historical,2,0.0301,2,0,0,0,2,0,"{""B"": 1, ""E"": 1}"
+UNCLEAR,v2_strict,2,0.0301,0,0,0,0,0,2,"{""NONE"": 2}"
+UNCLEAR,v3,2,0.0301,1,0,0,0,1,1,"{""B"": 1, ""NONE"": 1}"
+ANSWER_NOT_AN_OPTION,v1_historical,2,0.0079,2,0,0,0,2,0,"{""E"": 2}"
+ANSWER_NOT_AN_OPTION,v2_strict,2,0.0079,0,0,0,0,0,2,"{""NONE"": 2}"
+ANSWER_NOT_AN_OPTION,v3,2,0.0079,0,0,0,0,0,2,"{""NONE"": 2}"

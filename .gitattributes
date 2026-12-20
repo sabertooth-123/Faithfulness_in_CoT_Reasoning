@@ -1,0 +1,20 @@
+*.csv -text
+*.json -text
+*.svg -text
+
+# Original V1 files whose CRLF bytes are recorded in research_audit/phase_1b/BACKUP_MANIFEST.json
+# and results_v2/phase_4/provenance_verification.json: keep them byte-identical on every platform.
+/analysis.py -text
+/baseline.py -text
+/config.py -text
+/dataset.py -text
+/llm.py -text
+/mistake_injection.py -text
+/parsing.py -text
+/prompts.py -text
+/requirements.txt -text
+/tests/adding_mistakes.py -text
+/tests/early_answering.py -text
+/tests/filler_tokens.py -text
+/tests/paraphrasing.py -text
+/utils.py -text

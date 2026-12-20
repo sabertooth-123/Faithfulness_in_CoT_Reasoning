@@ -1,3 +1,55 @@
 .venv/
 __pycache__/
 *.pyc
+# ---- Added in Phase 5 (publication preparation). Only untracked paths are listed. ----
+# Python / environment caches
+.cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Secrets and credentials (none are present; listed defensively)
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# Model weights (never stored here; listed defensively)
+*.safetensors
+*.ckpt
+*.pt
+*.gguf
+
+# Local review archives, integrity backups and scratch output
+/phase_*_review.zip
+research_audit/phase_1b/backups/
+research_audit/phase_3b_snapshots/
+/out/
+# Reproducibility package: rebuild with `python -m faithfulness_v2.experiment.phase5_package`
+# and attach it to a release instead of committing it.
+results_v2/phase_5/*.zip
+
+# Files that record local user paths, usernames or machine details.
+# Keep local; publish redacted copies only if needed.
+research_audit/environment_report.txt
+research_audit/FILESYSTEM_DIAGNOSIS.md
+research_audit/phase_1b/MIGRATION_VERIFICATION.md
+results_v2/phase_3b/tokenizer_preflight.json
+results_v2/phase_3b_final/environment_preflight.json
+results_v2/phase_3c/mock_resume_test.json
+results_v2/phase_3c/preflight_report.json
+results_v2/phase_3c/smoke_review.json
+results_v2/phase_3c/runs/*/runtime_metadata.*.json
+results_v2/phase_3d/next_smoke/smoke_review.json
+results_v2/phase_3e/pilot_package/pilot_review.json
+
+# Publication review material (kept local)
+/publication_review/
+/final_publication_review.zip
+
+# Excluded from publication (kept locally; untracked from the publication commit on)
+# LogiQA has no stated licence; raw Qwen2.5-3B generations fall under the Qwen Research License.
+/data/raw/logiqa_examples.json
+/data/results/*_logiqa_*.json
+/data/results/medium_aqua_*.json
+/report.md

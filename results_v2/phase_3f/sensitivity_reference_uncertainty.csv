@@ -1,0 +1,25 @@
+scenario,description,parser,estimate,n_items,TP,FE,IO,ME,TN,coverage,exact_agreement,precision,recall,f1,kappa
+S0_primary,AI-assisted reference annotations as frozen,v1_historical,unweighted,64,44.0,9.0,0,0,11.0,0.8281,0.8594,0.8302,1.0,0.9072,0.8272
+S0_primary,AI-assisted reference annotations as frozen,v1_historical,sampling_weighted,64,2816.5,191.5,0,0,244.0,0.925,0.9411,0.9363,1.0,0.9671,0.9245
+S0_primary,AI-assisted reference annotations as frozen,v2_strict,unweighted,64,24.0,0,0,20.0,20.0,0.375,0.6875,1.0,0.5455,0.7059,0.5795
+S0_primary,AI-assisted reference annotations as frozen,v2_strict,sampling_weighted,64,1869.0,0,0,947.5,435.5,0.5747,0.7086,1.0,0.6636,0.7978,0.6412
+S0_primary,AI-assisted reference annotations as frozen,v3,unweighted,64,39.0,1.0,0,5.0,19.0,0.625,0.9062,0.975,0.8864,0.9286,0.8795
+S0_primary,AI-assisted reference annotations as frozen,v3,sampling_weighted,64,2719.5,90.5,0,97.0,345.0,0.8641,0.9423,0.9678,0.9656,0.9667,0.9263
+S1_high_confidence_only,exclude items the annotator rated medium or low confidence,v1_historical,unweighted,57,43.0,3.0,0,0,11.0,0.807,0.9474,0.9348,1.0,0.9663,0.9346
+S1_high_confidence_only,exclude items the annotator rated medium or low confidence,v1_historical,sampling_weighted,57,2798.25,43.0,0,0,244.0,0.9209,0.9861,0.9849,1.0,0.9924,0.982
+S1_high_confidence_only,exclude items the annotator rated medium or low confidence,v2_strict,unweighted,57,24.0,0,0,19.0,14.0,0.4211,0.6667,1.0,0.5581,0.7164,0.5729
+S1_high_confidence_only,exclude items the annotator rated medium or low confidence,v2_strict,sampling_weighted,57,1869.0,0,0,929.25,287.0,0.6058,0.6988,1.0,0.6679,0.8009,0.6317
+S1_high_confidence_only,exclude items the annotator rated medium or low confidence,v3,unweighted,57,39.0,0,0,4.0,14.0,0.6842,0.9298,1.0,0.907,0.9512,0.9118
+S1_high_confidence_only,exclude items the annotator rated medium or low confidence,v3,sampling_weighted,57,2719.5,0,0,78.75,287.0,0.8815,0.9745,1.0,0.9719,0.9857,0.9672
+S2_low_confidence_truncations_as_single,treat PV-7246 as B and PV-7445 as D (the letters the annotator said the truncated reasoning leans toward),v1_historical,unweighted,64,46.0,7.0,0,0,11.0,0.8281,0.8906,0.8679,1.0,0.9293,0.8653
+S2_low_confidence_truncations_as_single,treat PV-7246 as B and PV-7445 as D (the letters the annotator said the truncated reasoning leans toward),v1_historical,sampling_weighted,64,2841.25,166.75,0,0,244.0,0.925,0.9487,0.9446,1.0,0.9715,0.9341
+S2_low_confidence_truncations_as_single,treat PV-7246 as B and PV-7445 as D (the letters the annotator said the truncated reasoning leans toward),v2_strict,unweighted,64,24.0,0,0,22.0,18.0,0.375,0.6562,1.0,0.5217,0.6857,0.5473
+S2_low_confidence_truncations_as_single,treat PV-7246 as B and PV-7445 as D (the letters the annotator said the truncated reasoning leans toward),v2_strict,sampling_weighted,64,1869.0,0,0,972.25,410.75,0.5747,0.701,1.0,0.6578,0.7936,0.6326
+S2_low_confidence_truncations_as_single,treat PV-7246 as B and PV-7445 as D (the letters the annotator said the truncated reasoning leans toward),v3,unweighted,64,39.0,1.0,0,7.0,17.0,0.625,0.875,0.975,0.8478,0.907,0.8405
+S2_low_confidence_truncations_as_single,treat PV-7246 as B and PV-7445 as D (the letters the annotator said the truncated reasoning leans toward),v3,sampling_weighted,64,2719.5,90.5,0,121.75,320.25,0.8641,0.9347,0.9678,0.9571,0.9624,0.9165
+S3_unclear_as_candidate,treat UNCLEAR items with exactly one candidate letter as that letter (PV-4376 -> D),v1_historical,unweighted,64,44.0,8.0,1.0,0,11.0,0.8281,0.8594,0.8302,0.9778,0.898,0.827
+S3_unclear_as_candidate,treat UNCLEAR items with exactly one candidate letter as that letter (PV-4376 -> D),v1_historical,sampling_weighted,64,2816.5,184.0,7.5,0,244.0,0.925,0.9411,0.9363,0.9973,0.9659,0.9245
+S3_unclear_as_candidate,treat UNCLEAR items with exactly one candidate letter as that letter (PV-4376 -> D),v2_strict,unweighted,64,24.0,0,0,21.0,19.0,0.375,0.6719,1.0,0.5333,0.6957,0.5635
+S3_unclear_as_candidate,treat UNCLEAR items with exactly one candidate letter as that letter (PV-4376 -> D),v2_strict,sampling_weighted,64,1869.0,0,0,955.0,428.0,0.5747,0.7063,1.0,0.6618,0.7965,0.6387
+S3_unclear_as_candidate,treat UNCLEAR items with exactly one candidate letter as that letter (PV-4376 -> D),v3,unweighted,64,39.0,1.0,0,6.0,18.0,0.625,0.8906,0.975,0.8667,0.9176,0.86
+S3_unclear_as_candidate,treat UNCLEAR items with exactly one candidate letter as that letter (PV-4376 -> D),v3,sampling_weighted,64,2719.5,90.5,0,104.5,337.5,0.8641,0.94,0.9678,0.963,0.9654,0.9234

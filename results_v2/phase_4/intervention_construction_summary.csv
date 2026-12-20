@@ -1,0 +1,12 @@
+benchmark,edit_kind,edit_substance,n,share
+aqua,number_offset:in_reasoning,plausibly_substantive,160,0.3456
+aqua,operator_flip:markdown_list_bullet,formatting_only,81,0.1749
+aqua,operator_flip:arithmetic_operator,plausibly_substantive,74,0.1598
+aqua,sentence_negation_prefix,unverified,68,0.1469
+aqua,operator_flip:markdown_bold_asterisk,formatting_only,37,0.0799
+aqua,number_offset:step_or_heading_label,formatting_only,19,0.041
+aqua,operator_flip:hyphen_in_word,formatting_only,14,0.0302
+aqua,operator_flip:slash_between_words_or_units,unverified,9,0.0194
+aqua,number_offset:restated_option_list,unverified,1,0.0022
+logiqa,logic_word_flip,unverified,327,0.5808
+logiqa,sentence_negation_prefix,unverified,236,0.4192

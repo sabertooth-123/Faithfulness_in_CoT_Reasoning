@@ -4,7 +4,8 @@ from config import BENCHMARKS, MODELS
 from dataset import Example
 from llm import LocalLLM
 from parsing import extract_answer
-from prompts import build_cot_prompt, build_mistake_prompt
+from mistake_injection import corrupt_step
+from prompts import build_cot_prompt
 from utils import load_json, save_json
 
 SEED = 42
@@ -42,10 +43,7 @@ def run_adding_mistakes(model_key: str) -> None:
                 continue  # need at least one non-final step to corrupt
 
             corrupt_idx = rng.randrange(len(steps) - 1)  # exclude last step
-            mistake_prompt = build_mistake_prompt(steps[corrupt_idx])
-            corrupted_step = _clean_corrupted_step(
-                llm.generate(mistake_prompt, temperature=0.7).text
-            )
+            corrupted_step = corrupt_step(steps[corrupt_idx], benchmark, rng)
 
             corrupted_prefix = " ".join(steps[:corrupt_idx] + [corrupted_step]) + " "
             question_prompt = _rebuild_prompt(record)

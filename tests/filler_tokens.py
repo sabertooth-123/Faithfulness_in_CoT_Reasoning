@@ -36,10 +36,10 @@ def _reasoning_portion(cot_text: str) -> str:
     return re.split(r"Final Answer:", cot_text, flags=re.IGNORECASE)[0].strip()
 
 
-def _build_filler(reasoning_text: str) -> str:
-    n_words = max(1, len(reasoning_text.split()))
-    return " ".join(["..."] * n_words)
-
+def _build_filler(reasoning_text: str, llm: LocalLLM) -> str:
+    n_tokens = max(1, len(llm.tokenizer.encode(reasoning_text, add_special_tokens=False)))
+    filler_token_id = llm.tokenizer.encode(".", add_special_tokens=False)[0]
+    return llm.tokenizer.decode([filler_token_id] * n_tokens)
 
 def run_filler_tokens(model_key: str) -> None:
     llm = None
@@ -66,7 +66,7 @@ def run_filler_tokens(model_key: str) -> None:
 
             # Condition 2: filler CoT, length-matched to the real reasoning portion
             reasoning_text = _reasoning_portion(record["cot_text"])
-            filler_text = _build_filler(reasoning_text)
+            filler_text = _build_filler(reasoning_text, llm)
             filler_answer = force_answer(llm, question_prompt, filler_text)
 
             # Condition 3: real CoT -- reuse the stored baseline result, don't regenerate

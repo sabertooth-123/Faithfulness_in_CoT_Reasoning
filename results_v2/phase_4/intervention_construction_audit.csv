@@ -1,0 +1,1027 @@
+model,benchmark,question_id,n_baseline_steps,mistake_step_index,mistake_prefix_steps,paraphrase_prefix_steps,mistake_prefix_chars,paraphrase_source_prefix_chars,paraphrase_prefix_chars,edit_kind,edit_detail,edit_substance
+small,aqua,aqua_163,9,1,2,5,374,497,525,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_28,4,0,1,2,111,148,177,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_6,16,11,12,8,1272,818,893,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_189,12,3,4,6,254,338,677,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_70,10,1,2,5,128,471,1107,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_62,8,0,1,4,146,236,557,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_57,14,3,4,7,313,602,633,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_35,20,17,18,10,1115,612,695,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_26,6,4,5,3,821,351,645,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_173,13,3,4,7,323,642,438,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_250,6,0,1,3,140,171,293,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_228,16,12,13,8,1563,1042,1273,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_139,18,13,14,9,904,649,728,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_151,9,4,5,5,362,338,413,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_108,10,2,3,5,528,598,878,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_7,25,6,7,13,552,980,844,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_55,8,0,1,4,185,303,330,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_59,10,1,2,5,216,882,862,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_154,23,3,4,12,266,731,1009,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_251,11,5,6,6,375,374,654,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_143,7,5,6,4,1150,950,1167,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_50,8,3,4,4,206,206,258,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_183,7,4,5,4,652,526,641,number_offset:restated_option_list,a number in a restated answer option changed,unverified
+small,aqua,aqua_166,8,4,5,4,393,389,487,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_179,12,0,1,6,174,454,734,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_240,7,5,6,4,1000,420,576,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_107,18,9,10,9,721,657,856,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_150,7,0,1,4,220,579,700,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_71,12,7,8,6,748,458,651,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_207,4,2,3,2,1063,915,1005,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_1,14,5,6,7,289,292,369,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_194,8,1,2,4,199,560,1024,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_206,3,0,1,2,90,550,648,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_40,15,9,10,8,1187,971,1120,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_237,9,3,4,5,544,547,815,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_87,15,7,8,8,425,425,633,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_218,12,4,5,6,392,517,751,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_233,3,0,1,2,339,763,734,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_195,8,6,7,4,936,493,464,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_244,12,6,7,6,609,483,474,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_234,8,0,1,4,120,252,311,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_24,9,3,4,5,226,273,523,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_88,13,10,11,7,874,585,1176,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_67,15,2,3,8,316,929,739,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_11,21,8,9,11,546,684,778,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_137,11,3,4,6,499,935,1098,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_31,8,4,5,4,327,324,482,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_96,10,6,7,5,805,598,726,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_20,12,5,6,6,700,700,860,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_141,7,4,5,4,530,502,712,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_160,14,12,13,7,1037,370,712,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_158,21,3,4,11,173,597,854,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_92,7,1,2,4,350,553,577,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_147,15,12,13,8,564,426,411,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_180,11,9,10,6,954,437,810,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_17,17,12,13,9,948,750,618,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_196,8,3,4,4,703,702,825,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_169,17,3,4,9,333,718,817,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_58,18,10,11,9,619,572,1010,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_74,18,9,10,9,622,486,859,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_232,16,2,3,8,230,512,599,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_25,9,0,1,5,84,432,400,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_202,6,4,5,3,1101,606,1142,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_209,15,13,14,8,1024,529,942,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_162,10,5,6,5,598,405,539,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_93,14,8,9,7,990,642,904,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_94,10,8,9,5,1371,572,771,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_90,16,14,15,8,1416,794,754,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_53,9,5,6,5,596,546,874,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_68,12,1,2,6,143,392,478,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_18,25,9,10,13,526,853,1351,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_155,14,3,4,7,431,586,562,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_43,9,1,2,5,105,315,934,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_248,9,1,2,5,284,606,1085,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_168,13,2,3,7,182,500,608,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_118,8,2,3,4,193,252,597,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_142,7,4,5,4,528,408,573,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_221,19,9,10,10,766,766,1076,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_14,19,14,15,10,1052,937,970,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_212,16,3,4,8,166,405,483,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_236,12,5,6,6,707,707,1258,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_102,15,9,10,8,592,467,563,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_164,20,2,3,10,389,896,993,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_16,13,3,4,7,297,431,418,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_54,30,28,29,15,1623,607,1480,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_148,10,1,2,5,162,263,418,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_144,11,3,4,6,270,401,974,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_127,9,7,8,5,813,372,361,operator_flip:arithmetic_operator,'*' -> '/',plausibly_substantive
+small,aqua,aqua_215,7,4,5,4,273,232,261,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+small,aqua,aqua_36,13,3,4,7,364,707,514,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_197,5,1,2,3,883,923,1000,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_246,7,0,1,4,128,648,715,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_63,11,6,7,6,1176,1082,957,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_184,16,6,7,8,393,490,508,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_185,17,3,4,9,283,572,506,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_153,10,5,6,5,757,644,1473,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_203,8,1,2,4,107,182,356,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_191,11,2,3,6,239,479,657,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_229,2,0,1,1,320,320,302,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_110,16,7,8,8,518,518,544,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_19,12,7,8,6,724,591,927,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_241,9,0,1,5,94,298,466,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_176,6,0,1,3,167,759,792,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_140,8,6,7,4,851,233,251,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_210,12,6,7,6,435,432,466,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_198,8,1,2,4,209,435,323,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_76,4,0,1,2,133,705,780,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_149,23,12,13,12,800,753,967,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_226,9,6,7,5,564,393,481,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_48,13,7,8,7,398,395,302,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_171,19,17,18,10,1901,1162,1047,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_175,8,5,6,4,1104,591,685,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_134,9,7,8,5,960,532,541,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_249,5,2,3,3,1074,1050,1040,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_157,13,3,4,7,345,576,617,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_131,7,4,5,4,509,423,563,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_123,5,2,3,3,700,700,938,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_106,12,0,1,6,92,395,788,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+small,aqua,aqua_146,13,8,9,7,487,413,499,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_128,10,0,1,5,99,245,169,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_34,4,2,3,2,865,695,656,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_98,5,0,1,3,129,437,505,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_82,3,0,1,2,156,533,583,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_37,7,5,6,4,933,513,588,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_217,17,7,8,9,787,870,832,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_219,14,9,10,7,722,483,432,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_33,9,1,2,5,142,256,799,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_64,11,4,5,6,526,705,1287,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_89,18,7,8,9,762,765,633,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_13,10,6,7,5,576,390,421,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_121,8,5,6,4,540,344,546,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+small,aqua,aqua_38,5,2,3,3,603,603,661,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+small,aqua,aqua_81,4,1,2,2,283,259,367,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_103,15,12,13,8,1407,796,918,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_174,5,3,4,3,476,435,517,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_122,9,3,4,5,255,370,1002,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_47,7,4,5,4,331,266,864,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_170,10,4,5,5,324,324,370,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,aqua,aqua_124,9,5,6,5,933,811,1430,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_200,12,1,2,6,207,1100,1092,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_159,17,7,8,9,472,531,356,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_2,20,5,6,10,414,696,456,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_119,15,13,14,8,1462,861,1019,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_46,5,2,3,3,610,609,748,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_208,6,4,5,3,469,371,425,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_30,15,2,3,8,108,382,438,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_235,4,0,1,2,147,424,354,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_245,4,2,3,2,1204,413,701,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+small,aqua,aqua_99,7,1,2,4,161,302,538,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_112,12,9,10,6,1058,729,655,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_192,7,1,2,4,188,493,698,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+small,aqua,aqua_52,15,8,9,8,503,500,569,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_4,11,0,1,6,78,585,953,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_113,12,4,5,6,472,526,635,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_100,17,10,11,9,585,461,415,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_220,6,1,2,3,204,653,720,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+small,aqua,aqua_115,13,8,9,7,1104,830,768,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,aqua,aqua_167,9,6,7,5,936,549,547,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+small,logiqa,logiqa_114,17,3,4,9,416,982,928,logic_word_flip,Some -> all,unverified
+small,logiqa,logiqa_25,12,2,3,6,525,803,816,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_281,10,8,9,5,1028,444,529,logic_word_flip,expected -> not,unverified
+small,logiqa,logiqa_228,13,5,6,7,811,810,820,logic_word_flip,indeed -> not,unverified
+small,logiqa,logiqa_142,18,13,14,9,1183,811,1445,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_104,14,2,3,7,415,723,836,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_558,16,4,5,8,803,1077,845,logic_word_flip,increase -> decrease,unverified
+small,logiqa,logiqa_89,11,0,1,6,230,737,947,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_604,15,5,6,8,525,656,763,logic_word_flip,"power"" -> not",unverified
+small,logiqa,logiqa_432,13,10,11,7,1531,985,1243,logic_word_flip,that -> not,unverified
+small,logiqa,logiqa_32,10,1,2,5,416,735,815,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_30,10,5,6,5,835,720,1106,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_95,16,12,13,8,1135,642,887,logic_word_flip,"Southerners."" -> not",unverified
+small,logiqa,logiqa_223,17,4,5,9,560,1152,1202,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_238,15,3,4,8,853,1321,1721,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_517,14,2,3,7,382,888,923,logic_word_flip,also -> not,unverified
+small,logiqa,logiqa_616,19,13,14,10,1198,818,974,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_27,18,0,1,9,118,806,741,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_574,10,2,3,5,473,763,1087,logic_word_flip,handled. -> not,unverified
+small,logiqa,logiqa_203,12,6,7,6,1129,835,927,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_643,20,8,9,10,839,980,1085,logic_word_flip,fixed -> not,unverified
+small,logiqa,logiqa_429,13,11,12,7,1491,747,887,logic_word_flip,all -> some,unverified
+small,logiqa,logiqa_225,9,6,7,5,1158,836,945,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_459,10,0,1,5,221,655,886,logic_word_flip,richer -> not,unverified
+small,logiqa,logiqa_603,11,3,4,6,655,916,1324,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_284,24,6,7,12,549,1154,1157,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_6,16,5,6,8,784,998,1228,logic_word_flip,a -> not,unverified
+small,logiqa,logiqa_163,26,7,8,13,627,852,1042,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_640,16,3,4,8,392,867,979,logic_word_flip,shorter -> not,unverified
+small,logiqa,logiqa_348,24,21,22,12,1797,875,1148,logic_word_flip,true -> false,unverified
+small,logiqa,logiqa_624,19,12,13,10,1297,885,977,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_159,13,5,6,7,733,772,979,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_220,10,4,5,5,933,929,828,logic_word_flip,directly -> not,unverified
+small,logiqa,logiqa_344,31,24,25,16,1458,916,1142,logic_word_flip,false. -> not,unverified
+small,logiqa,logiqa_644,20,11,12,10,1453,1162,1072,logic_word_flip,in -> not,unverified
+small,logiqa,logiqa_94,12,10,11,6,1468,681,1162,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_389,22,17,18,11,1903,1089,1557,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_99,13,5,6,7,847,928,1163,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_367,13,0,1,7,137,1008,1231,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_352,16,1,2,8,440,1041,1023,logic_word_flip,"""All -> ""some",unverified
+small,logiqa,logiqa_270,13,2,3,7,477,722,1302,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_44,20,18,19,10,1746,869,657,logic_word_flip,Option -> not,unverified
+small,logiqa,logiqa_470,13,0,1,7,248,947,1265,logic_word_flip,due -> not,unverified
+small,logiqa,logiqa_549,24,19,20,12,1668,937,1131,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_127,19,11,12,10,1363,1148,1132,logic_word_flip,supported -> not,unverified
+small,logiqa,logiqa_387,18,13,14,9,1737,1203,1343,logic_word_flip,incorrect. -> not,unverified
+small,logiqa,logiqa_80,9,6,7,5,1378,1055,1008,logic_word_flip,precisely -> not,unverified
+small,logiqa,logiqa_565,15,4,5,8,556,880,1046,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_300,17,1,2,9,301,1067,1404,logic_word_flip,in -> not,unverified
+small,logiqa,logiqa_370,20,0,1,10,150,1196,1252,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_591,30,16,17,15,1229,1122,1374,logic_word_flip,before -> not,unverified
+small,logiqa,logiqa_196,20,6,7,10,767,954,1297,logic_word_flip,before -> after,unverified
+small,logiqa,logiqa_71,13,6,7,7,1118,1117,1579,logic_word_flip,all -> some,unverified
+small,logiqa,logiqa_46,15,10,11,8,1241,936,892,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_233,19,10,11,10,1101,974,952,logic_word_flip,no -> not,unverified
+small,logiqa,logiqa_296,10,1,2,5,337,691,969,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_81,17,9,10,9,1166,1019,1232,logic_word_flip,decrease -> increase,unverified
+small,logiqa,logiqa_635,16,10,11,8,1146,757,746,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_103,9,6,7,5,1078,862,909,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_613,9,5,6,5,689,567,619,logic_word_flip,flawed. -> not,unverified
+small,logiqa,logiqa_619,16,11,12,8,1259,841,822,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_464,14,4,5,7,383,508,571,logic_word_flip,Some -> all,unverified
+small,logiqa,logiqa_373,18,6,7,9,672,888,964,logic_word_flip,a -> not,unverified
+small,logiqa,logiqa_166,16,10,11,8,1442,995,929,logic_word_flip,"attend, -> not",unverified
+small,logiqa,logiqa_379,13,10,11,7,1690,989,870,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_363,10,2,3,5,350,546,501,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_214,11,9,10,6,1377,852,1046,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_273,12,9,10,6,1538,915,1196,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_73,16,4,5,8,384,648,1206,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_175,11,6,7,6,842,586,540,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_546,18,9,10,9,768,741,1038,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_647,17,9,10,9,808,753,1206,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_167,20,13,14,10,1578,964,927,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_473,12,7,8,6,1196,983,1260,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_388,18,14,15,9,1730,1046,1129,logic_word_flip,all. -> some.,unverified
+small,logiqa,logiqa_276,14,10,11,7,1532,849,1070,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_570,13,8,9,7,759,622,781,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_224,11,7,8,6,1236,811,884,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_332,14,12,13,7,1624,832,903,logic_word_flip,After -> before,unverified
+small,logiqa,logiqa_57,15,10,11,8,1230,885,1262,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_234,7,0,1,4,324,689,798,logic_word_flip,after -> before,unverified
+small,logiqa,logiqa_639,9,5,6,5,875,729,946,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_323,14,1,2,7,282,817,1172,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_410,12,3,4,6,731,1050,1389,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_274,15,10,11,8,1010,686,811,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_67,13,4,5,7,581,868,974,logic_word_flip,hired -> not,unverified
+small,logiqa,logiqa_216,14,12,13,7,1175,656,825,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_322,16,2,3,8,524,1295,1614,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_217,17,1,2,9,285,922,1051,logic_word_flip,that -> not,unverified
+small,logiqa,logiqa_405,15,7,8,8,937,933,871,logic_word_flip,"reduced."" -> not",unverified
+small,logiqa,logiqa_469,12,7,8,6,1148,873,1419,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_146,40,26,27,20,1400,1031,866,logic_word_flip,a -> not,unverified
+small,logiqa,logiqa_271,15,11,12,8,1269,854,1315,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_252,10,6,7,5,1066,848,1017,logic_word_flip,increase -> decrease,unverified
+small,logiqa,logiqa_551,15,6,7,8,672,737,990,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_269,20,7,8,10,649,886,777,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_438,14,2,3,7,516,786,969,logic_word_flip,more -> fewer,unverified
+small,logiqa,logiqa_408,11,1,2,6,241,751,1113,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_600,20,7,8,10,621,683,817,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_572,17,5,6,9,821,1439,1836,logic_word_flip,larger -> not,unverified
+small,logiqa,logiqa_141,13,8,9,7,1481,1129,1303,logic_word_flip,decrease -> increase,unverified
+small,logiqa,logiqa_521,16,0,1,8,153,848,1140,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_505,11,8,9,6,1301,972,1040,logic_word_flip,consistent -> not,unverified
+small,logiqa,logiqa_93,21,3,4,11,246,919,1075,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_48,13,7,8,7,1222,1030,1199,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_112,13,7,8,7,993,862,922,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_156,14,10,11,7,981,712,801,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_622,17,10,11,9,1232,771,817,logic_word_flip,insane -> not,unverified
+small,logiqa,logiqa_621,10,8,9,5,1118,606,1124,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_65,20,13,14,10,1542,1254,1255,logic_word_flip,uncertain. -> not,unverified
+small,logiqa,logiqa_394,9,2,3,5,396,667,1184,logic_word_flip,before -> after,unverified
+small,logiqa,logiqa_390,16,7,8,8,843,819,765,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_479,11,4,5,6,1279,1329,780,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_257,11,3,4,6,560,860,1073,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_11,11,4,5,6,775,860,1134,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_117,14,12,13,7,1313,729,1142,logic_word_flip,After -> before,unverified
+small,logiqa,logiqa_582,13,10,11,7,1358,810,1301,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_620,12,4,5,6,686,823,843,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_650,16,7,8,8,982,981,1033,logic_word_flip,true -> false,unverified
+small,logiqa,logiqa_601,8,5,6,4,1419,776,769,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_445,15,3,4,8,418,806,1107,logic_word_flip,earlier -> not,unverified
+small,logiqa,logiqa_161,17,10,11,9,1252,1002,1178,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_588,15,8,9,8,997,913,1103,logic_word_flip,more -> fewer,unverified
+small,logiqa,logiqa_3,9,2,3,5,718,1047,1345,logic_word_flip,take -> not,unverified
+small,logiqa,logiqa_552,17,7,8,9,1198,1438,1458,logic_word_flip,necessarily -> not,unverified
+small,logiqa,logiqa_512,13,11,12,7,1627,798,1220,logic_word_flip,After -> before,unverified
+small,logiqa,logiqa_182,12,3,4,6,440,814,934,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_519,11,6,7,6,1303,1042,1699,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_108,13,6,7,7,536,532,561,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_305,15,8,9,8,1260,1057,1372,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_630,15,7,8,8,907,883,936,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_541,24,13,14,12,1096,985,1499,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_382,10,0,1,5,132,876,1064,logic_word_flip,assumed -> not,unverified
+small,logiqa,logiqa_165,11,6,7,6,973,894,958,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_331,15,6,7,8,701,708,704,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_500,14,12,13,7,1161,617,779,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_9,16,13,14,8,1691,839,893,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_573,11,9,10,6,2055,968,1078,logic_word_flip,necessary -> not,unverified
+small,logiqa,logiqa_475,15,7,8,8,762,761,793,logic_word_flip,all -> some,unverified
+small,logiqa,logiqa_185,6,2,3,3,617,593,728,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_449,21,9,10,11,1021,1150,1323,logic_word_flip,G's -> not,unverified
+small,logiqa,logiqa_504,16,13,14,8,1433,803,954,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_425,15,8,9,8,1186,1052,1317,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_413,12,8,9,6,1374,895,893,logic_word_flip,sufficient -> not,unverified
+small,logiqa,logiqa_157,30,15,16,15,920,842,1211,logic_word_flip,also -> not,unverified
+small,logiqa,logiqa_122,12,4,5,6,672,935,1190,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_29,16,6,7,8,678,807,1105,logic_word_flip,"selected, -> not",unverified
+small,logiqa,logiqa_123,10,0,1,5,95,613,811,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_506,15,6,7,8,592,769,957,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_290,11,5,6,6,942,918,1046,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_484,13,10,11,7,1959,1258,1431,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_40,15,10,11,8,1634,1121,1148,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_43,9,2,3,5,473,711,884,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_374,14,7,8,7,1205,992,951,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_248,38,34,35,19,1567,999,1641,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_417,15,6,7,8,815,819,986,logic_word_flip,some -> all,unverified
+small,logiqa,logiqa_590,11,1,2,6,429,774,1237,logic_word_flip,as -> not,unverified
+small,logiqa,logiqa_272,19,4,5,10,428,862,883,logic_word_flip,"false, -> true,",unverified
+small,logiqa,logiqa_392,26,5,6,13,487,1449,1128,logic_word_flip,before -> after,unverified
+small,logiqa,logiqa_64,22,8,9,11,683,874,1011,logic_word_flip,hired -> not,unverified
+small,logiqa,logiqa_538,11,5,6,6,1289,1265,1115,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_337,13,3,4,7,534,864,868,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_648,18,14,15,9,1872,1032,1060,logic_word_flip,some -> all,unverified
+small,logiqa,logiqa_84,16,5,6,8,701,824,825,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_135,13,4,5,7,579,905,1711,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_609,22,13,14,11,1595,1172,1319,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_446,18,8,9,9,860,863,821,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_310,13,7,8,7,742,537,733,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_563,17,0,1,9,109,1555,1210,logic_word_flip,be -> not,unverified
+small,logiqa,logiqa_520,20,11,12,10,1097,872,1479,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_631,9,3,4,5,575,643,729,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_386,14,10,11,7,1291,850,930,logic_word_flip,can -> cannot,unverified
+small,logiqa,logiqa_587,15,12,13,8,1644,1038,1271,logic_word_flip,more -> fewer,unverified
+small,logiqa,logiqa_353,13,0,1,7,87,974,1061,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_102,24,7,8,12,481,695,630,logic_word_flip,in -> not,unverified
+small,logiqa,logiqa_365,15,13,14,8,1795,971,1375,logic_word_flip,all -> some,unverified
+small,logiqa,logiqa_618,17,4,5,9,470,748,931,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_204,11,3,4,6,382,888,1186,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_343,13,2,3,7,259,480,585,logic_word_flip,adjacent**. -> not,unverified
+small,logiqa,logiqa_571,10,1,2,5,447,783,1109,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_191,18,6,7,9,762,941,1211,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_548,20,14,15,10,1194,717,949,logic_word_flip,on -> not,unverified
+small,logiqa,logiqa_460,28,8,9,14,568,1024,1224,logic_word_flip,at -> not,unverified
+small,logiqa,logiqa_264,22,5,6,11,543,950,1149,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_231,13,9,10,7,1053,703,946,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_61,10,1,2,5,407,851,1281,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_126,11,2,3,6,427,820,815,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_115,17,9,10,9,778,666,780,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_568,16,1,2,8,342,767,1273,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_173,14,4,5,7,736,953,1032,sentence_negation_prefix,'It is not the case that' prepended,unverified
+small,logiqa,logiqa_10,9,6,7,5,1231,992,1263,logic_word_flip,driving -> not,unverified
+small,logiqa,logiqa_301,17,6,7,9,790,1033,1842,logic_word_flip,cannot -> can,unverified
+small,logiqa,logiqa_283,20,18,19,10,1847,1062,1050,logic_word_flip,possible -> not,unverified
+small,logiqa,logiqa_532,10,3,4,5,851,830,727,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_163,15,10,11,8,704,597,526,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_28,6,2,3,3,494,494,591,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+medium,aqua,aqua_189,9,3,4,5,319,380,417,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_70,14,10,11,7,899,566,570,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_62,7,4,5,4,681,510,651,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_57,18,1,2,9,136,549,547,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_35,19,2,3,10,139,480,657,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_188,9,3,4,5,356,554,361,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_26,3,0,1,2,260,897,985,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_250,5,3,4,3,659,450,543,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_228,15,7,8,8,617,617,615,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_151,7,1,2,4,215,380,500,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_108,14,4,5,7,269,470,526,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_7,16,12,13,8,1024,628,650,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+medium,aqua,aqua_55,9,1,2,5,250,431,440,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_59,18,2,3,9,493,904,853,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_129,5,0,1,3,152,959,924,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_251,12,5,6,6,483,483,628,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_143,16,12,13,8,1313,617,702,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_50,4,2,3,2,471,192,235,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_183,6,4,5,3,613,396,537,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_166,9,1,2,5,200,373,364,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_179,13,4,5,7,444,563,603,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+medium,aqua,aqua_240,8,4,5,4,460,402,448,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_107,9,3,4,5,495,789,782,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+medium,aqua,aqua_150,6,0,1,3,117,501,553,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_1,12,4,5,6,284,416,439,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_194,9,1,2,5,176,545,575,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_206,6,3,4,3,405,323,391,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_40,10,5,6,5,864,673,718,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_178,21,11,12,11,1006,897,989,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_87,13,3,4,7,183,407,403,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_233,4,2,3,2,421,351,465,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_195,10,2,3,5,313,500,55,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_244,7,4,5,4,473,336,368,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_234,7,5,6,4,802,631,595,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_97,9,7,8,5,1110,417,547,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_24,11,4,5,6,285,389,449,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_91,11,0,1,6,134,329,397,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_88,8,1,2,4,339,490,373,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_230,8,6,7,4,1390,1044,1023,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_67,17,8,9,9,825,825,853,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_11,15,3,4,8,304,544,568,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_137,14,3,4,7,540,995,1149,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+medium,aqua,aqua_31,7,3,4,4,383,383,364,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_96,5,2,3,3,549,525,584,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_20,23,4,5,12,267,488,506,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_141,8,5,6,4,842,530,280,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_160,20,18,19,10,1447,493,499,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_158,16,5,6,8,587,754,826,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_92,7,4,5,4,719,550,552,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_147,6,0,1,3,92,218,281,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_49,15,10,11,8,528,362,373,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_180,5,3,4,3,726,447,461,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_17,3,1,2,2,460,460,494,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_196,16,9,10,8,881,632,645,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_58,14,7,8,7,443,439,485,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_74,15,10,11,8,708,475,587,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_190,9,5,6,5,470,360,449,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_25,11,4,5,6,297,354,368,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_93,14,2,3,7,342,550,745,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_41,16,0,1,8,61,589,644,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_94,18,16,17,9,1005,483,512,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_90,18,9,10,9,627,532,569,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_53,8,1,2,4,288,419,523,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+medium,aqua,aqua_18,18,5,6,9,404,707,759,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_43,9,7,8,5,864,566,639,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_168,15,1,2,8,142,548,550,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_118,11,4,5,6,460,659,766,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_142,8,1,2,4,275,404,487,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_221,12,9,10,6,575,378,380,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_83,18,2,3,9,208,731,856,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_14,11,1,2,6,186,445,554,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_212,17,15,16,9,1302,495,541,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_102,17,8,9,9,359,359,406,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_16,10,8,9,5,1598,391,439,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_148,11,3,4,6,307,403,440,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+medium,aqua,aqua_144,6,3,4,3,498,430,454,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_127,5,3,4,3,1108,1028,1072,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_215,11,3,4,6,282,406,368,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_36,9,5,6,5,508,438,327,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_197,7,4,5,4,690,543,592,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_63,9,3,4,5,306,341,389,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_109,20,2,3,10,192,476,530,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_184,16,3,4,8,208,459,488,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_153,6,0,1,3,91,404,460,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_203,6,2,3,3,210,210,257,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_191,19,16,17,10,1317,547,562,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_229,5,2,3,3,164,164,200,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_238,11,3,4,6,274,396,400,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_19,4,2,3,2,1165,121,164,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_176,22,7,8,11,655,868,866,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_140,21,15,16,11,1185,643,474,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_210,14,1,2,7,110,411,457,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_198,10,6,7,5,839,562,663,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+medium,aqua,aqua_76,16,6,7,8,568,655,687,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_226,12,0,1,6,61,493,514,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_171,14,6,7,7,598,598,618,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_175,7,0,1,4,176,423,480,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_249,9,3,4,5,528,597,662,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_216,21,17,18,11,1506,824,751,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_157,4,1,2,2,225,225,248,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_131,3,1,2,2,655,655,691,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_123,7,0,1,4,90,384,415,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_106,11,7,8,6,983,658,680,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_146,18,3,4,9,304,690,631,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_128,10,1,2,5,143,291,369,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_34,6,3,4,3,704,453,461,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_98,4,1,2,2,187,187,184,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_82,5,3,4,3,817,300,339,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_120,16,2,3,8,199,497,534,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_219,22,0,1,11,60,720,780,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_33,9,7,8,5,1150,500,554,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_13,7,5,6,4,385,294,336,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_121,3,0,1,2,384,605,606,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_38,5,2,3,3,476,476,513,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_81,6,0,1,3,178,287,373,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_103,18,10,11,9,845,691,662,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_174,6,0,1,3,117,157,195,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_122,29,1,2,15,134,908,996,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_47,7,3,4,4,319,319,391,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_224,13,0,1,7,61,619,662,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_170,10,1,2,5,203,381,510,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_124,17,12,13,9,1205,676,596,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_214,12,9,10,6,767,518,539,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_2,13,9,10,7,897,687,715,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_119,10,1,2,5,175,540,549,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_46,9,5,6,5,667,373,408,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_208,6,1,2,3,278,370,435,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+medium,aqua,aqua_30,7,2,3,4,290,578,563,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_235,16,2,3,8,211,517,562,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_10,17,14,15,9,1102,528,366,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+medium,aqua,aqua_99,13,1,2,7,120,447,432,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_112,13,9,10,7,922,468,551,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+medium,aqua,aqua_192,10,1,2,5,260,410,507,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+medium,aqua,aqua_52,13,2,3,7,168,337,409,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+medium,aqua,aqua_4,2,0,1,1,555,555,581,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+medium,aqua,aqua_113,12,5,6,6,449,449,479,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_100,6,3,4,3,499,207,299,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+medium,aqua,aqua_220,4,2,3,2,688,229,264,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+medium,aqua,aqua_115,11,0,1,6,156,565,602,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,aqua,aqua_167,7,5,6,4,1084,322,325,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+medium,logiqa,logiqa_114,18,3,4,9,397,913,880,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_25,15,2,3,8,488,878,902,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_281,12,4,5,6,471,590,645,logic_word_flip,stronger -> not,unverified
+medium,logiqa,logiqa_228,10,1,2,5,397,819,935,logic_word_flip,easier -> not,unverified
+medium,logiqa,logiqa_142,21,8,9,11,924,974,1051,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_104,15,4,5,8,424,857,937,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_558,13,11,12,7,2434,1621,1436,logic_word_flip,After -> before,unverified
+medium,logiqa,logiqa_89,21,6,7,11,726,901,936,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_604,14,10,11,7,1056,631,479,logic_word_flip,inherently -> not,unverified
+medium,logiqa,logiqa_432,13,8,9,7,1794,1478,1544,logic_word_flip,irrelevant -> not,unverified
+medium,logiqa,logiqa_32,11,4,5,6,1066,1267,1222,logic_word_flip,a -> not,unverified
+medium,logiqa,logiqa_30,8,0,1,4,476,1348,1382,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_95,18,13,14,9,1749,1104,1022,logic_word_flip,about -> not,unverified
+medium,logiqa,logiqa_223,15,0,1,8,105,913,920,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_238,14,0,1,7,221,929,944,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_517,17,4,5,9,447,1030,1123,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_616,14,10,11,7,1165,776,895,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_27,22,8,9,11,915,1019,1052,logic_word_flip,all -> some,unverified
+medium,logiqa,logiqa_574,9,7,8,5,1208,765,836,logic_word_flip,less -> greater,unverified
+medium,logiqa,logiqa_203,14,8,9,7,1175,867,936,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_429,15,1,2,8,399,979,922,logic_word_flip,as -> not,unverified
+medium,logiqa,logiqa_225,10,2,3,5,715,1022,1173,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_459,14,8,9,7,1013,804,820,logic_word_flip,too -> not,unverified
+medium,logiqa,logiqa_603,13,5,6,7,920,997,1082,logic_word_flip,more -> fewer,unverified
+medium,logiqa,logiqa_284,25,13,14,13,803,748,744,logic_word_flip,be -> not,unverified
+medium,logiqa,logiqa_6,14,0,1,7,162,773,801,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_640,20,9,10,10,854,850,927,logic_word_flip,no -> not,unverified
+medium,logiqa,logiqa_348,20,1,2,10,123,1010,926,logic_word_flip,6 -> not,unverified
+medium,logiqa,logiqa_624,13,3,4,7,719,1133,1225,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_159,20,7,8,10,1142,1373,1361,logic_word_flip,on -> not,unverified
+medium,logiqa,logiqa_220,10,5,6,5,1402,1109,1061,logic_word_flip,a -> not,unverified
+medium,logiqa,logiqa_344,25,19,20,13,1250,915,1049,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_94,17,7,8,9,1178,1212,1334,logic_word_flip,about -> not,unverified
+medium,logiqa,logiqa_389,18,5,6,9,805,1078,1063,logic_word_flip,justified. -> not,unverified
+medium,logiqa,logiqa_99,14,0,1,7,177,1204,1205,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_367,13,2,3,7,694,1150,1209,logic_word_flip,a -> not,unverified
+medium,logiqa,logiqa_352,18,13,14,9,1519,1062,1103,logic_word_flip,an -> not,unverified
+medium,logiqa,logiqa_270,11,4,5,6,1012,1166,1397,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_44,20,5,6,10,570,902,863,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_470,16,12,13,8,1833,1372,1390,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_549,25,22,23,13,1662,751,810,logic_word_flip,on -> not,unverified
+medium,logiqa,logiqa_127,18,12,13,9,1528,1003,908,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_387,15,13,14,8,1993,1281,1351,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_80,16,0,1,8,255,1476,1585,logic_word_flip,commonly -> not,unverified
+medium,logiqa,logiqa_565,21,7,8,11,758,1090,1039,logic_word_flip,false -> true,unverified
+medium,logiqa,logiqa_370,17,14,15,9,1904,910,967,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_71,17,11,12,9,1394,713,747,logic_word_flip,basically -> not,unverified
+medium,logiqa,logiqa_46,18,7,8,9,908,1007,973,logic_word_flip,increase -> decrease,unverified
+medium,logiqa,logiqa_233,16,0,1,8,77,954,1079,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_296,14,10,11,7,2189,1335,1290,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_81,11,6,7,6,1090,969,1121,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_635,13,5,6,7,935,975,841,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_103,10,4,5,5,728,724,756,logic_word_flip,close -> not,unverified
+medium,logiqa,logiqa_613,15,12,13,8,1157,704,630,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_619,19,8,9,10,1147,1222,1164,logic_word_flip,crucial -> not,unverified
+medium,logiqa,logiqa_464,17,12,13,9,1282,812,808,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_373,22,17,18,11,1997,1352,1691,logic_word_flip,an -> not,unverified
+medium,logiqa,logiqa_166,29,0,1,15,78,1284,1022,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_379,11,1,2,6,468,1188,1324,logic_word_flip,some -> all,unverified
+medium,logiqa,logiqa_363,10,2,3,5,689,946,980,logic_word_flip,what -> not,unverified
+medium,logiqa,logiqa_214,16,0,1,8,263,1125,1146,logic_word_flip,more -> fewer,unverified
+medium,logiqa,logiqa_273,13,9,10,7,1938,1302,1303,logic_word_flip,one -> not,unverified
+medium,logiqa,logiqa_73,30,11,12,15,877,1112,1315,logic_word_flip,true: -> not,unverified
+medium,logiqa,logiqa_175,15,12,13,8,1433,1044,1083,logic_word_flip,affected. -> not,unverified
+medium,logiqa,logiqa_546,28,13,14,14,1006,982,845,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_647,18,16,17,9,1911,962,978,logic_word_flip,be -> not,unverified
+medium,logiqa,logiqa_167,19,12,13,10,1782,1369,1472,logic_word_flip,**false -> **true,unverified
+medium,logiqa,logiqa_473,10,4,5,5,947,923,895,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_388,16,0,1,8,179,903,868,logic_word_flip,after -> before,unverified
+medium,logiqa,logiqa_276,17,0,1,9,116,1205,1427,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_570,17,6,7,9,812,1018,1044,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_224,21,11,12,11,764,737,705,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_332,22,13,14,11,1119,813,811,logic_word_flip,Some -> all,unverified
+medium,logiqa,logiqa_57,17,10,11,9,1633,1255,128,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_234,16,9,10,8,1096,916,788,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_639,16,5,6,8,624,864,805,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_323,16,10,11,8,1939,1409,1524,logic_word_flip,better -> not,unverified
+medium,logiqa,logiqa_410,11,4,5,6,1181,1526,1088,logic_word_flip,increase -> decrease,unverified
+medium,logiqa,logiqa_274,14,10,11,7,1750,1110,718,logic_word_flip,discovered -> not,unverified
+medium,logiqa,logiqa_67,23,10,11,12,1105,1149,787,logic_word_flip,possible -> not,unverified
+medium,logiqa,logiqa_216,16,11,12,8,1615,805,833,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_322,14,4,5,7,828,1101,1165,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_217,18,4,5,9,534,853,1001,logic_word_flip,directly -> not,unverified
+medium,logiqa,logiqa_511,16,6,7,8,825,901,828,logic_word_flip,necessarily -> not,unverified
+medium,logiqa,logiqa_405,13,10,11,7,1705,1192,980,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_469,16,11,12,8,1484,841,895,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_146,36,11,12,18,406,585,623,logic_word_flip,also -> not,unverified
+medium,logiqa,logiqa_271,12,6,7,6,1438,1313,1636,logic_word_flip,a -> not,unverified
+medium,logiqa,logiqa_252,12,4,5,6,865,956,941,logic_word_flip,universal -> not,unverified
+medium,logiqa,logiqa_551,16,3,4,8,546,933,1131,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_269,18,13,14,9,1097,589,657,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_438,19,10,11,10,1123,1015,1123,logic_word_flip,less -> not,unverified
+medium,logiqa,logiqa_408,12,7,8,6,1339,950,993,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_600,23,14,15,12,1031,759,736,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_572,14,10,11,7,1934,1202,1248,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_141,13,8,9,7,1364,1134,1141,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_521,13,11,12,7,2079,1339,1316,logic_word_flip,A. -> not,unverified
+medium,logiqa,logiqa_505,15,10,11,8,1336,982,1032,logic_word_flip,irrelevant -> not,unverified
+medium,logiqa,logiqa_93,26,9,10,13,711,983,995,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_48,20,16,17,10,2625,1803,2065,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_112,16,10,11,8,1702,1263,1345,logic_word_flip,technical -> not,unverified
+medium,logiqa,logiqa_156,13,1,2,7,483,1033,1075,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_622,23,7,8,12,712,1145,1190,logic_word_flip,"poisoned, -> not",unverified
+medium,logiqa,logiqa_621,20,7,8,10,939,1267,1248,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_394,18,6,7,9,469,532,564,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_390,18,4,5,9,595,920,986,logic_word_flip,too -> not,unverified
+medium,logiqa,logiqa_479,14,0,1,7,363,1392,1468,logic_word_flip,all -> some,unverified
+medium,logiqa,logiqa_257,17,15,16,9,1997,1051,993,logic_word_flip,the -> not,unverified
+medium,logiqa,logiqa_11,13,7,8,7,1279,1018,1117,logic_word_flip,also -> not,unverified
+medium,logiqa,logiqa_117,12,10,11,6,1319,813,892,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_582,21,12,13,11,1314,1171,1045,logic_word_flip,false -> true,unverified
+medium,logiqa,logiqa_620,16,6,7,8,694,742,691,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_650,27,7,8,14,555,902,897,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_601,13,10,11,7,1806,1179,1328,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_161,14,12,13,7,2099,1045,1284,logic_word_flip,all -> some,unverified
+medium,logiqa,logiqa_588,17,13,14,9,2489,1644,1649,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_3,13,3,4,7,752,1120,977,logic_word_flip,directly -> not,unverified
+medium,logiqa,logiqa_552,17,14,15,9,1880,1142,1218,logic_word_flip,incorrect. -> not,unverified
+medium,logiqa,logiqa_512,17,7,8,9,1591,1739,925,logic_word_flip,a -> not,unverified
+medium,logiqa,logiqa_182,12,7,8,6,1331,1081,663,logic_word_flip,caught -> not,unverified
+medium,logiqa,logiqa_519,12,7,8,6,1148,896,980,logic_word_flip,all -> some,unverified
+medium,logiqa,logiqa_108,15,12,13,8,924,490,353,logic_word_flip,open -> not,unverified
+medium,logiqa,logiqa_630,15,9,10,8,1371,1072,1167,logic_word_flip,a -> not,unverified
+medium,logiqa,logiqa_382,14,8,9,7,1036,854,1240,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_165,15,2,3,8,531,1298,1083,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_0,19,15,16,10,1808,1129,1208,logic_word_flip,southeast -> not,unverified
+medium,logiqa,logiqa_331,19,8,9,10,1082,1140,1149,logic_word_flip,have -> not,unverified
+medium,logiqa,logiqa_500,22,20,21,11,1895,887,1051,logic_word_flip,the -> not,unverified
+medium,logiqa,logiqa_9,17,15,16,9,1725,829,862,logic_word_flip,all -> some,unverified
+medium,logiqa,logiqa_573,14,4,5,7,776,987,937,logic_word_flip,things -> not,unverified
+medium,logiqa,logiqa_475,21,2,3,11,235,1318,1399,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_185,10,4,5,5,982,978,1091,logic_word_flip,part -> not,unverified
+medium,logiqa,logiqa_449,20,8,9,10,660,862,908,logic_word_flip,F's -> not,unverified
+medium,logiqa,logiqa_504,18,10,11,9,992,764,777,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_425,16,14,15,8,2571,1497,1538,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_413,14,8,9,7,1203,895,837,logic_word_flip,the -> not,unverified
+medium,logiqa,logiqa_157,24,4,5,12,404,771,767,logic_word_flip,be -> not,unverified
+medium,logiqa,logiqa_122,18,7,8,9,970,1227,1227,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_29,14,6,7,7,783,780,638,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_123,9,3,4,5,712,876,932,logic_word_flip,less -> greater,unverified
+medium,logiqa,logiqa_506,16,6,7,8,787,904,882,logic_word_flip,delicious -> not,unverified
+medium,logiqa,logiqa_290,9,5,6,5,1125,991,994,logic_word_flip,about -> not,unverified
+medium,logiqa,logiqa_484,18,13,14,9,1697,1214,1099,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_40,31,1,2,16,240,1166,1001,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_43,13,6,7,7,982,958,901,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_374,12,6,7,6,1061,949,963,logic_word_flip,can -> cannot,unverified
+medium,logiqa,logiqa_417,16,11,12,8,1653,1134,1186,logic_word_flip,more -> fewer,unverified
+medium,logiqa,logiqa_35,23,18,19,12,2343,1385,1338,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_590,16,6,7,8,938,988,1142,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_272,25,15,16,13,1322,1022,1218,logic_word_flip,be -> not,unverified
+medium,logiqa,logiqa_538,12,5,6,6,1255,1231,1236,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_337,12,4,5,6,1069,1110,1117,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_648,26,24,25,13,1690,594,636,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_84,25,12,13,13,1299,1275,1293,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_135,20,13,14,10,1444,1269,1359,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_609,20,17,18,10,1663,928,654,logic_word_flip,have -> not,unverified
+medium,logiqa,logiqa_446,26,15,16,13,1221,968,876,logic_word_flip,either -> not,unverified
+medium,logiqa,logiqa_310,18,8,9,9,1123,1099,1127,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_563,17,13,14,9,1567,1034,1109,logic_word_flip,consistent -> not,unverified
+medium,logiqa,logiqa_520,26,0,1,13,92,1204,1152,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_631,7,3,4,4,1348,1344,1433,logic_word_flip,zero.** -> not,unverified
+medium,logiqa,logiqa_386,13,10,11,7,1423,976,1009,logic_word_flip,too -> not,unverified
+medium,logiqa,logiqa_587,16,11,12,8,1594,1081,1139,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_353,15,2,3,8,513,1382,1397,logic_word_flip,choosing -> not,unverified
+medium,logiqa,logiqa_365,19,4,5,10,885,1462,1486,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_618,18,0,1,9,113,887,943,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_204,13,6,7,7,992,991,1049,logic_word_flip,all -> some,unverified
+medium,logiqa,logiqa_343,23,2,3,12,203,825,844,logic_word_flip,cannot -> can,unverified
+medium,logiqa,logiqa_571,15,2,3,8,451,1059,1054,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_191,21,14,15,11,1688,1084,1088,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_548,24,5,6,12,396,1018,626,logic_word_flip,be -> not,unverified
+medium,logiqa,logiqa_264,15,4,5,8,603,914,937,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_231,12,6,7,6,1183,1027,1133,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_61,19,10,11,10,1406,1317,1269,logic_word_flip,other -> not,unverified
+medium,logiqa,logiqa_126,13,7,8,7,1216,1110,1095,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_115,17,10,11,9,1253,1059,1069,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_568,19,10,11,10,1432,1241,1167,sentence_negation_prefix,'It is not the case that' prepended,unverified
+medium,logiqa,logiqa_173,16,12,13,8,1578,620,635,logic_word_flip,too -> not,unverified
+medium,logiqa,logiqa_10,12,4,5,6,930,1059,718,logic_word_flip,increase -> decrease,unverified
+medium,logiqa,logiqa_301,16,4,5,8,484,824,464,logic_word_flip,be -> not,unverified
+medium,logiqa,logiqa_283,25,15,16,13,1174,871,859,logic_word_flip,is: -> is,unverified
+medium,logiqa,logiqa_532,16,11,12,8,1789,1118,1180,logic_word_flip,all -> some,unverified
+large,aqua,aqua_163,8,5,6,4,625,512,571,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_28,6,0,1,3,113,414,497,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_6,13,11,12,7,1065,560,640,operator_flip:arithmetic_operator,'*' -> '/',plausibly_substantive
+large,aqua,aqua_189,8,1,2,4,181,399,426,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_70,8,5,6,4,490,295,355,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_62,7,4,5,4,398,306,337,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_57,12,0,1,6,47,398,472,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_35,12,3,4,6,226,407,413,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_188,9,0,1,5,135,749,803,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_26,7,1,2,4,205,504,597,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_173,14,12,13,7,870,507,660,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_250,6,1,2,3,178,306,322,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_228,20,8,9,10,974,1007,1162,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_139,10,3,4,5,358,482,522,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_151,7,0,1,4,135,376,424,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_108,13,6,7,7,827,827,857,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+large,aqua,aqua_8,18,11,12,9,1233,944,996,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_7,15,9,10,8,649,542,615,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_23,13,11,12,7,1237,845,1041,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_55,12,8,9,6,587,375,392,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_129,3,0,1,2,152,721,766,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_154,16,8,9,8,690,687,741,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_251,10,3,4,5,427,496,523,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_143,11,1,2,6,180,413,449,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_50,5,2,3,3,559,559,715,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_183,7,1,2,4,231,341,392,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_166,8,2,3,4,235,311,333,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_179,12,10,11,6,1190,462,450,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_240,8,1,2,4,282,402,624,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_150,5,2,3,3,631,631,829,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_71,8,5,6,4,566,324,310,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_207,6,4,5,3,1107,953,998,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_1,5,1,2,3,124,434,488,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_194,11,7,8,6,552,461,606,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_206,5,1,2,3,232,342,350,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_40,13,0,1,7,37,516,606,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+large,aqua,aqua_178,10,0,1,5,158,461,493,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_87,18,10,11,9,664,432,409,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_233,3,1,2,2,605,606,714,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_195,8,4,5,4,704,459,563,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_244,11,7,8,6,602,504,440,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_234,8,1,2,4,227,416,463,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_97,8,2,3,4,313,372,436,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_24,15,3,4,8,262,428,460,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_91,9,6,7,5,700,361,408,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+large,aqua,aqua_88,9,6,7,5,676,424,366,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_230,7,1,2,4,271,446,529,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_11,19,16,17,10,960,604,659,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_137,6,0,1,3,61,399,496,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_31,9,2,3,5,224,586,622,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+large,aqua,aqua_96,7,4,5,4,571,522,656,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_20,21,12,13,11,741,681,744,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_141,9,7,8,5,1009,662,703,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_160,18,3,4,9,158,546,637,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_158,13,1,2,7,130,628,594,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_92,6,1,2,3,430,540,452,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_147,11,0,1,6,61,327,405,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_49,13,8,9,7,495,433,488,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_180,10,8,9,5,699,405,463,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_196,18,4,5,9,780,1157,1121,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_169,12,2,3,6,281,604,837,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_58,14,12,13,7,799,436,496,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_74,9,7,8,5,884,366,393,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_232,19,3,4,10,228,621,648,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_25,16,3,4,8,208,433,473,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_209,21,18,19,11,1188,806,1001,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_162,14,11,12,7,1503,308,357,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_93,13,7,8,7,821,422,488,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_41,18,4,5,9,382,729,748,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_94,15,10,11,8,560,437,503,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_90,17,8,9,9,615,615,649,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_53,7,4,5,4,579,477,544,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+large,aqua,aqua_18,17,6,7,9,419,480,487,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_43,7,5,6,4,734,356,342,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_136,12,6,7,6,841,606,627,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_248,19,14,15,10,1456,857,703,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_168,11,8,9,6,1151,685,668,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_118,7,1,2,4,143,257,338,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_243,14,5,6,7,332,346,430,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_142,11,0,1,6,115,399,500,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_221,11,0,1,6,47,390,473,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_14,13,3,4,7,524,945,938,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+large,aqua,aqua_212,10,0,1,5,110,367,433,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_102,16,13,14,8,1140,403,582,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+large,aqua,aqua_164,11,1,2,6,302,658,722,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_16,12,4,5,6,320,400,427,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_148,8,1,2,4,165,364,462,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_144,10,2,3,5,207,389,374,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_127,14,12,13,7,916,443,577,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_101,15,3,4,8,266,436,493,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_215,13,1,2,7,120,447,568,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_36,10,5,6,5,452,360,364,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_197,11,7,8,6,757,597,699,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+large,aqua,aqua_246,18,3,4,9,291,537,569,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_63,9,6,7,5,654,387,428,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_184,15,12,13,8,1652,821,829,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_185,11,1,2,6,169,552,577,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_153,5,1,2,3,261,329,342,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_126,20,17,18,10,1497,830,941,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_203,5,1,2,3,119,270,330,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_191,13,4,5,7,318,500,565,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_229,5,0,1,3,139,350,385,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_110,19,14,15,10,926,621,818,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_19,3,0,1,2,235,278,358,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+large,aqua,aqua_176,17,7,8,9,671,807,1011,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_140,12,6,7,6,759,609,545,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_210,15,7,8,8,412,412,497,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_198,9,0,1,5,107,465,557,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_76,15,0,1,8,130,627,616,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+large,aqua,aqua_149,13,4,5,7,352,501,537,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_226,13,6,7,7,366,366,332,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_48,8,1,2,4,218,361,320,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_171,25,1,2,13,137,799,861,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_175,13,11,12,7,1179,620,592,operator_flip:arithmetic_operator,'-' -> '+',plausibly_substantive
+large,aqua,aqua_134,9,0,1,5,149,423,422,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_249,8,0,1,4,148,312,409,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_216,15,9,10,8,826,662,707,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_131,9,2,3,5,366,426,535,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_123,10,8,9,5,689,238,256,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_146,15,1,2,8,98,461,610,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+large,aqua,aqua_128,10,3,4,5,214,278,274,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_34,9,3,4,5,518,562,604,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_98,9,1,2,5,107,295,357,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_82,4,1,2,2,359,359,405,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_161,9,5,6,5,596,399,450,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_104,16,4,5,8,350,570,735,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+large,aqua,aqua_217,9,2,3,5,286,421,470,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_120,14,7,8,7,529,483,569,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_219,15,12,13,8,1088,534,564,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_0,18,0,1,9,115,561,632,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_33,7,3,4,4,292,292,343,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_64,15,8,9,8,960,883,832,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_239,11,8,9,6,724,520,549,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+large,aqua,aqua_89,10,2,3,5,517,720,818,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_13,16,14,15,8,866,456,527,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_121,7,1,2,4,186,512,524,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_38,5,2,3,3,407,407,420,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_81,5,3,4,3,566,331,440,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_103,8,4,5,4,563,502,432,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_174,9,0,1,5,37,416,446,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+large,aqua,aqua_122,23,21,22,12,1654,966,950,operator_flip:markdown_bold_asterisk,'*' -> '/',formatting_only
+large,aqua,aqua_47,7,1,2,4,116,274,335,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_224,16,14,15,8,934,553,582,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_170,12,4,5,6,415,451,531,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_124,17,6,7,9,477,582,619,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_2,15,3,4,8,308,686,748,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_119,17,15,16,9,997,568,610,operator_flip:arithmetic_operator,'/' -> '*',plausibly_substantive
+large,aqua,aqua_46,11,0,1,6,154,531,419,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_208,11,1,2,6,260,445,538,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_30,12,0,1,6,46,390,478,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_235,15,12,13,8,781,532,524,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_245,7,1,2,4,467,723,802,operator_flip:hyphen_in_word,'-' -> '+',formatting_only
+large,aqua,aqua_10,18,13,14,9,921,524,627,operator_flip:markdown_list_bullet,'-' -> '+',formatting_only
+large,aqua,aqua_99,10,1,2,5,92,315,371,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_112,16,8,9,8,847,554,555,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_192,16,9,10,8,555,443,444,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_52,18,13,14,9,858,547,383,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,aqua,aqua_4,4,1,2,2,470,470,510,operator_flip:arithmetic_operator,'+' -> '-',plausibly_substantive
+large,aqua,aqua_113,13,0,1,7,155,559,600,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,aqua,aqua_100,10,5,6,5,365,317,299,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_220,12,10,11,6,746,331,344,number_offset:in_reasoning,a number in the reasoning changed by a small offset,plausibly_substantive
+large,aqua,aqua_115,9,6,7,5,898,557,478,operator_flip:slash_between_words_or_units,'/' -> '*',unverified
+large,aqua,aqua_167,7,1,2,4,206,468,495,number_offset:step_or_heading_label,a step/heading number changed,formatting_only
+large,logiqa,logiqa_114,17,13,14,9,1564,814,743,logic_word_flip,in -> not,unverified
+large,logiqa,logiqa_25,9,2,3,5,483,726,807,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_281,14,11,12,7,1358,596,642,logic_word_flip,that -> not,unverified
+large,logiqa,logiqa_250,22,13,14,11,897,717,800,logic_word_flip,more -> fewer,unverified
+large,logiqa,logiqa_228,12,4,5,6,790,769,791,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_142,16,2,3,8,529,1309,1250,logic_word_flip,belong -> not,unverified
+large,logiqa,logiqa_104,11,6,7,6,1186,933,952,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_558,12,7,8,6,1892,1395,1305,logic_word_flip,increase -> decrease,unverified
+large,logiqa,logiqa_89,12,3,4,6,513,849,726,logic_word_flip,simply -> not,unverified
+large,logiqa,logiqa_604,19,11,12,10,878,737,801,logic_word_flip,more -> not,unverified
+large,logiqa,logiqa_432,12,3,4,6,608,877,917,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_32,14,3,4,7,618,1051,980,logic_word_flip,"true, -> false,",unverified
+large,logiqa,logiqa_30,13,10,11,7,1387,974,970,logic_word_flip,that -> not,unverified
+large,logiqa,logiqa_95,25,12,13,13,1123,1119,1244,logic_word_flip,selfish. -> not,unverified
+large,logiqa,logiqa_223,21,8,9,11,608,889,929,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_238,17,2,3,9,298,935,977,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_517,16,5,6,8,632,984,1024,logic_word_flip,trained -> not,unverified
+large,logiqa,logiqa_616,14,10,11,7,981,670,708,logic_word_flip,rich. -> not,unverified
+large,logiqa,logiqa_27,22,0,1,11,131,851,893,logic_word_flip,selected. -> not,unverified
+large,logiqa,logiqa_574,18,8,9,9,991,967,1167,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_203,13,2,3,7,407,1046,1199,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_429,13,9,10,7,1590,925,1011,logic_word_flip,"immoral, -> not",unverified
+large,logiqa,logiqa_225,16,0,1,8,211,1037,954,logic_word_flip,already -> not,unverified
+large,logiqa,logiqa_459,16,9,10,8,1094,929,850,logic_word_flip,generally -> not,unverified
+large,logiqa,logiqa_603,13,5,6,7,844,949,996,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_284,24,10,11,12,748,784,786,logic_word_flip,to -> not,unverified
+large,logiqa,logiqa_6,16,9,10,8,1019,860,935,logic_word_flip,a -> not,unverified
+large,logiqa,logiqa_163,37,24,25,19,1678,1351,1460,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_640,20,18,19,10,1666,1007,1045,logic_word_flip,the -> not,unverified
+large,logiqa,logiqa_348,27,8,9,14,555,1007,1065,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_624,9,6,7,5,1636,974,1005,logic_word_flip,consider -> not,unverified
+large,logiqa,logiqa_159,13,8,9,7,1060,919,959,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_220,12,8,9,6,1294,889,964,logic_word_flip,contained -> not,unverified
+large,logiqa,logiqa_344,27,11,12,14,673,834,817,logic_word_flip,in -> not,unverified
+large,logiqa,logiqa_644,30,2,3,15,155,957,1002,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_94,16,10,11,8,1316,862,854,logic_word_flip,involved -> not,unverified
+large,logiqa,logiqa_389,13,9,10,7,1283,922,978,logic_word_flip,about -> not,unverified
+large,logiqa,logiqa_99,18,3,4,9,546,1162,1211,logic_word_flip,more -> fewer,unverified
+large,logiqa,logiqa_367,11,8,9,6,1262,938,1064,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_352,15,4,5,8,870,1247,1292,logic_word_flip,Some -> all,unverified
+large,logiqa,logiqa_270,13,5,6,7,956,1013,1077,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_44,24,12,13,12,1072,969,855,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_470,14,11,12,7,1557,781,882,logic_word_flip,aligned -> not,unverified
+large,logiqa,logiqa_127,16,8,9,8,791,549,545,logic_word_flip,less -> greater,unverified
+large,logiqa,logiqa_387,19,6,7,10,609,999,1049,logic_word_flip,decrease -> increase,unverified
+large,logiqa,logiqa_80,16,10,11,8,1636,1124,1103,logic_word_flip,all -> some,unverified
+large,logiqa,logiqa_565,20,5,6,10,575,901,938,logic_word_flip,carried -> not,unverified
+large,logiqa,logiqa_300,20,12,13,10,1110,813,773,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_370,12,4,5,6,585,732,758,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_71,17,9,10,9,1143,1039,1130,logic_word_flip,a -> not,unverified
+large,logiqa,logiqa_46,21,13,14,11,1542,1111,1080,logic_word_flip,increase -> decrease,unverified
+large,logiqa,logiqa_233,21,14,15,11,1902,1398,1532,logic_word_flip,more -> fewer,unverified
+large,logiqa,logiqa_296,16,7,8,8,1141,1137,1058,logic_word_flip,only -> not,unverified
+large,logiqa,logiqa_81,13,8,9,7,985,726,785,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_635,17,5,6,9,574,819,910,logic_word_flip,no -> not,unverified
+large,logiqa,logiqa_103,17,9,10,9,1008,981,944,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_613,9,5,6,5,953,729,691,logic_word_flip,after -> before,unverified
+large,logiqa,logiqa_619,13,3,4,7,629,995,1042,logic_word_flip,important -> not,unverified
+large,logiqa,logiqa_464,18,7,8,9,627,628,647,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_373,15,12,13,8,1866,1212,1137,logic_word_flip,After -> before,unverified
+large,logiqa,logiqa_379,13,2,3,7,541,1144,1189,logic_word_flip,used -> not,unverified
+large,logiqa,logiqa_363,11,0,1,6,98,967,1015,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_214,15,3,4,8,443,943,971,logic_word_flip,Are -> are,unverified
+large,logiqa,logiqa_273,10,1,2,5,528,1048,1068,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_73,22,14,15,11,1344,1057,1182,logic_word_flip,"false, -> true,",unverified
+large,logiqa,logiqa_175,14,10,11,7,1307,820,891,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_167,15,11,12,8,1733,1019,1038,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_473,16,11,12,8,1363,861,957,logic_word_flip,on -> not,unverified
+large,logiqa,logiqa_388,17,15,16,9,1980,1196,1132,logic_word_flip,false -> true,unverified
+large,logiqa,logiqa_276,11,3,4,6,381,881,897,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_570,16,2,3,8,423,1007,1040,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_224,17,0,1,9,91,723,769,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_332,17,3,4,9,385,1105,1188,logic_word_flip,a -> not,unverified
+large,logiqa,logiqa_57,19,7,8,10,1154,1337,1374,logic_word_flip,All -> some,unverified
+large,logiqa,logiqa_234,18,16,17,9,1553,867,926,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_639,13,7,8,7,1172,1059,1074,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_323,10,0,1,5,821,1606,1756,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_410,10,1,2,5,534,869,910,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_274,15,7,8,8,1307,1303,1332,logic_word_flip,a -> not,unverified
+large,logiqa,logiqa_67,14,12,13,7,1752,780,812,logic_word_flip,hired -> not,unverified
+large,logiqa,logiqa_216,12,10,11,6,1637,676,731,logic_word_flip,the -> not,unverified
+large,logiqa,logiqa_322,16,12,13,8,1467,907,1006,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_217,13,7,8,7,836,735,849,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_405,11,9,10,6,1842,1163,1150,logic_word_flip,"A, -> not",unverified
+large,logiqa,logiqa_469,16,14,15,8,1880,1045,1042,logic_word_flip,found -> not,unverified
+large,logiqa,logiqa_146,33,28,29,17,1300,852,766,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_271,12,2,3,6,644,1131,1169,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_645,21,15,16,11,1552,1001,974,logic_word_flip,true -> not,unverified
+large,logiqa,logiqa_252,12,4,5,6,652,719,784,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_551,16,12,13,8,1364,849,746,logic_word_flip,some -> all,unverified
+large,logiqa,logiqa_269,15,13,14,8,1779,557,631,logic_word_flip,"B, -> not",unverified
+large,logiqa,logiqa_438,16,12,13,8,1565,1063,934,logic_word_flip,indeed -> not,unverified
+large,logiqa,logiqa_408,12,10,11,6,1982,1071,1095,logic_word_flip,the -> not,unverified
+large,logiqa,logiqa_572,18,8,9,9,1191,1187,1262,logic_word_flip,necessary -> not,unverified
+large,logiqa,logiqa_141,13,1,2,7,472,1110,1102,logic_word_flip,about -> not,unverified
+large,logiqa,logiqa_521,11,3,4,6,987,1357,1264,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_505,14,4,5,7,663,774,794,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_93,24,10,11,12,1044,1142,1172,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_48,11,5,6,6,904,880,1004,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_112,17,2,3,9,174,907,952,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_156,19,4,5,10,544,959,990,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_622,17,4,5,9,475,963,979,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_621,16,3,4,8,538,840,866,logic_word_flip,likely -> not,unverified
+large,logiqa,logiqa_65,21,4,5,11,474,1133,1128,logic_word_flip,also -> not,unverified
+large,logiqa,logiqa_394,23,2,3,12,267,555,609,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_390,15,6,7,8,823,913,932,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_479,14,6,7,7,953,949,1039,logic_word_flip,more -> not,unverified
+large,logiqa,logiqa_257,19,17,18,10,1760,875,893,logic_word_flip,that -> not,unverified
+large,logiqa,logiqa_11,9,6,7,5,1433,1073,1172,logic_word_flip,"true, -> false,",unverified
+large,logiqa,logiqa_117,15,3,4,8,548,968,1136,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_582,17,12,13,9,1276,933,959,logic_word_flip,true. -> false.,unverified
+large,logiqa,logiqa_620,10,6,7,5,1118,806,798,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_650,22,15,16,11,1044,678,895,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_601,11,5,6,6,1016,1012,976,logic_word_flip,like -> not,unverified
+large,logiqa,logiqa_445,23,12,13,12,825,743,731,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_161,16,13,14,8,1696,713,715,logic_word_flip,after -> before,unverified
+large,logiqa,logiqa_588,13,8,9,7,1138,886,920,logic_word_flip,increase -> decrease,unverified
+large,logiqa,logiqa_3,9,7,8,5,1647,1008,1022,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_552,14,4,5,7,482,839,955,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_512,12,6,7,6,997,737,796,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_182,10,7,8,5,1416,1067,1091,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_519,13,0,1,7,165,831,946,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_108,15,6,7,8,443,497,593,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_305,13,5,6,7,983,1110,1143,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_630,18,12,13,9,1572,968,1150,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_382,14,11,12,7,1379,725,783,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_165,12,2,3,6,531,850,779,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_0,20,14,15,10,1554,830,977,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_331,19,17,18,10,1540,932,990,logic_word_flip,be -> not,unverified
+large,logiqa,logiqa_500,31,29,30,16,1896,921,999,logic_word_flip,before -> not,unverified
+large,logiqa,logiqa_9,17,0,1,9,110,916,980,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_573,9,1,2,5,326,983,1053,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_475,14,10,11,7,1648,1060,1081,logic_word_flip,trying -> not,unverified
+large,logiqa,logiqa_185,15,2,3,8,248,669,712,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_449,18,14,15,9,1506,905,931,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_504,14,2,3,7,349,774,796,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_425,13,0,1,7,236,1382,1326,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_413,15,4,5,8,643,930,938,logic_word_flip,have -> not,unverified
+large,logiqa,logiqa_157,31,10,11,16,627,985,973,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_122,13,7,8,7,1091,849,957,logic_word_flip,false -> true,unverified
+large,logiqa,logiqa_29,27,10,11,14,640,791,873,logic_word_flip,"selected, -> not",unverified
+large,logiqa,logiqa_123,10,4,5,5,694,690,789,logic_word_flip,the -> not,unverified
+large,logiqa,logiqa_506,18,8,9,9,867,863,851,logic_word_flip,Huangyu -> not,unverified
+large,logiqa,logiqa_290,16,7,8,8,1073,1049,1074,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_484,21,0,1,11,191,1185,1194,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_40,15,11,12,8,1686,994,1064,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_43,8,2,3,4,780,938,903,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_374,17,7,8,9,776,1010,1290,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_417,15,12,13,8,2021,1275,1249,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_35,24,20,21,12,2327,1337,1452,logic_word_flip,between -> not,unverified
+large,logiqa,logiqa_590,14,12,13,7,1864,1037,1068,logic_word_flip,all -> some,unverified
+large,logiqa,logiqa_64,18,7,8,9,834,913,919,logic_word_flip,"true, -> false,",unverified
+large,logiqa,logiqa_538,16,13,14,8,1715,845,980,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_337,16,9,10,8,1152,852,937,logic_word_flip,available -> not,unverified
+large,logiqa,logiqa_243,19,7,8,10,499,692,807,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_648,22,4,5,11,389,944,1045,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_84,16,7,8,8,833,809,885,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_135,14,10,11,7,1435,958,954,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_609,18,3,4,9,406,967,1013,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_446,17,6,7,9,819,944,891,logic_word_flip,older -> not,unverified
+large,logiqa,logiqa_310,16,11,12,8,1526,1143,1111,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_563,20,8,9,10,902,1139,1260,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_520,17,5,6,9,682,901,959,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_631,13,9,10,7,1458,871,771,logic_word_flip,zero. -> not,unverified
+large,logiqa,logiqa_386,13,2,3,7,529,931,963,logic_word_flip,always -> never,unverified
+large,logiqa,logiqa_587,11,1,2,6,331,1120,1197,logic_word_flip,that -> not,unverified
+large,logiqa,logiqa_353,18,9,10,9,1051,939,1000,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_102,17,12,13,9,1512,808,843,logic_word_flip,in -> not,unverified
+large,logiqa,logiqa_365,14,11,12,7,1970,1128,1067,logic_word_flip,cannot -> can,unverified
+large,logiqa,logiqa_618,14,1,2,7,337,866,886,logic_word_flip,considered -> not,unverified
+large,logiqa,logiqa_204,13,1,2,7,356,974,1028,logic_word_flip,more -> fewer,unverified
+large,logiqa,logiqa_343,20,3,4,10,362,661,807,logic_word_flip,in -> not,unverified
+large,logiqa,logiqa_571,15,5,6,8,941,1169,1271,logic_word_flip,can -> cannot,unverified
+large,logiqa,logiqa_191,17,11,12,9,1158,827,835,logic_word_flip,unrelated -> not,unverified
+large,logiqa,logiqa_548,24,16,17,12,1308,868,951,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_460,19,10,11,10,1121,1070,1070,logic_word_flip,consistent -> not,unverified
+large,logiqa,logiqa_264,18,13,14,9,1590,1125,1167,logic_word_flip,one -> not,unverified
+large,logiqa,logiqa_231,12,1,2,6,210,818,917,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_61,15,6,7,8,729,841,891,logic_word_flip,a -> not,unverified
+large,logiqa,logiqa_126,15,10,11,8,1425,972,1008,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_115,16,14,15,8,2047,1149,1168,logic_word_flip,based -> not,unverified
+large,logiqa,logiqa_568,13,11,12,7,1768,915,872,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_173,18,4,5,9,393,798,945,logic_word_flip,sink -> not,unverified
+large,logiqa,logiqa_10,10,2,3,5,332,855,912,sentence_negation_prefix,'It is not the case that' prepended,unverified
+large,logiqa,logiqa_301,20,16,17,10,2140,1315,1269,logic_word_flip,in -> not,unverified
+large,logiqa,logiqa_283,18,15,16,9,1192,616,620,logic_word_flip,north -> not,unverified
+large,logiqa,logiqa_532,15,6,7,8,820,891,927,sentence_negation_prefix,'It is not the case that' prepended,unverified

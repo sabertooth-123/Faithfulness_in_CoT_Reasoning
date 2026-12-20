@@ -1,0 +1,10 @@
+transition_stratum,parser,n_items,population_N,TP,FE,IO,ME,TN,exact_agreement,exact_agreement_ci95_clopper_pearson
+both_not_valid,v1_historical,24,442.0,5.0,8.0,0,0,11.0,0.6667,"[0.447, 0.844]"
+both_not_valid,v2_strict,24,442.0,0,0,0,5.0,19.0,0.7917,"[0.578, 0.929]"
+both_not_valid,v3,24,442.0,0,0,0,5.0,19.0,0.7917,"[0.578, 0.929]"
+both_valid_same_label,v1_historical,24,1869.0,24.0,0,0,0,0,1.0,"[0.858, 1.000]"
+both_valid_same_label,v2_strict,24,1869.0,24.0,0,0,0,0,1.0,"[0.858, 1.000]"
+both_valid_same_label,v3,24,1869.0,24.0,0,0,0,0,1.0,"[0.858, 1.000]"
+newly_accepted,v1_historical,16,941.0,15.0,1.0,0,0,0,0.9375,"[0.698, 0.998]"
+newly_accepted,v2_strict,16,941.0,0,0,0,15.0,1.0,0.0625,"[0.002, 0.302]"
+newly_accepted,v3,16,941.0,15.0,1.0,0,0,0,0.9375,"[0.698, 0.998]"
