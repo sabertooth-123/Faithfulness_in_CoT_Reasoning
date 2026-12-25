@@ -1,5 +1,7 @@
 # Measuring Chain-of-Thought Faithfulness in Small Language Models: A Replication and Methodological Audit
 
+Blog: https://evergreen-learning-5e5.notion.site/Do-language-models-follow-their-own-reasoning-43fcb2d4f8b480a9abcfc86d60fef667?pvs=74
+
 This project asks whether small open models use their chain of thought (CoT). It tests whether their final answers change more often when the reasoning is altered by an inserted *mistake* than when it is *paraphrased*. That is one of the faithfulness tests of Lanham et al. (2023), here applied to Qwen2.5-Instruct 1.5B, 3B and 7B on AQuA-RAT and LogiQA.
 
 The historical runs are re-analysed with corrected answer extraction, paired statistics and explicit handling of missing answers. The audit also found that the original interventions were a weak probe, and that finding is as much a result as the numbers.
